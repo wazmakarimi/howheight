@@ -85,4 +85,4 @@ Source: `~/workspace/user/files/relatedQueries__2.csv` — Related queries for
 "how height", Worldwide, past 24h (2026-11-17 22:23 – 2026-11-18 22:23 IST).
 Evergreen gap: no HowHeight article yet answers "how to increase height".
 
-- [ ] #40 `how-to-increase-height` — How to Increase Height: What Actually Works (and What Doesn't) (guides) — from Trends data: "how to increase height" (relative interest 37) + "how to grow height" (19); note: article must be honest about growth plates / age limits, posture, sleep and nutrition — no miracle-cure claims
+- [x] #40 `how-to-increase-height` — How to Increase Height: What Actually Works (and What Doesn't) (guides) — from Trends data: "how to increase height" (relative interest 37) + "how to grow height" (19); note: article must be honest about growth plates / age limits, posture, sleep and nutrition — no miracle-cure claims — published 2026-11-29 (with 3 site-rendered screenshots)

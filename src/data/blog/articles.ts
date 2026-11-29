@@ -8276,5 +8276,248 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     ],
     relatedSlugs: ['tom-cruise-height-comparison', 'zendaya-height-vs-tom-holland', 'superhero-heights-compared', 'is-6-feet-rare-height-percentiles', 'what-does-5ft10-look-like', 'shortest-celebrities-height-comparison', 'dwayne-johnson-height-comparison'],
   },
+  {
+    slug: 'how-to-increase-height',
+    title: "How to Increase Height: What Actually Works (and What Doesn't)",
+    h1: 'How to Increase Height: The Honest Answer Depends on Your Growth Plates',
+    description:
+      "Can you actually increase your height? It depends on one thing: whether your growth plates are still open. While they are, sleep, nutrition and treating any medical condition help you reach your genetic potential. Once they close — usually 14–16 for girls and 16–18 for boys — no exercise, stretch, supplement or food adds a centimetre of bone. This article explains the growth-plate rule, what genuinely helps while you are still growing, what does not work at any age, what adults can still change (posture recovers 1–2 cm), and the one real adult option — limb-lengthening surgery — with its actual cost, gain and risks.",
+    category: 'guides',
+    author: SITE_AUTHOR,
+    publishedDate: '2026-11-29T09:00:00Z',
+    updatedDate: '2026-11-29T09:00:00Z',
+    readingTimeMinutes: 9,
+    quickAnswer: {
+      summary:
+        "Whether you can increase your height depends entirely on whether your growth plates — the cartilage discs at the ends of your long bones — are still open. While they are open, roughly until 14–16 for girls and 16–18 for boys, good sleep, proper nutrition and treating any medical condition help you reach your full genetic height. Once the plates fuse into solid bone, no exercise, stretch, supplement or food can lengthen a bone again. Adults can still recover 1–2 cm through posture, gain 2–5 cm invisibly with shoe lifts, and appear taller with clothing choices — and the only method that adds real bone length in adulthood is limb-lengthening surgery, which typically adds about 8 cm at a cost of around $125,000, with months of recovery and real risks.",
+      keyTakeaway:
+        "If your growth plates are still open, protect your growth: sleep well, eat well, and see a doctor about anything that might be holding it back. If they are closed, nobody can sell you extra centimetres — the honest adult gains are 1–2 cm of posture, a few centimetres of shoe lift, and, if you are willing to pay roughly $125,000 and spend months recovering, about 8 cm from surgery.",
+      dataPoints: [
+        { label: 'Growth plates close', value: 'Girls ~14–16, boys ~16–18; all closed by 19 (girls) and 21 (boys)' },
+        { label: 'Genetics', value: '~80% of height variation is inherited' },
+        { label: 'Posture recovery (adults)', value: '1–2 cm of height you already have' },
+        { label: 'Morning vs evening', value: 'You are ~2 cm taller in the morning than in the evening' },
+        { label: 'Limb-lengthening surgery', value: '~8 cm (3 in) typical femur gain; ~$125,000 at HSS' },
+        { label: 'Shoe lifts', value: '2–5 cm, invisible — the only instant adult gain' },
+      ],
+    },
+    featuredEntities: [
+      { category: 'human', id: 'male', customHeightCm: 175, label: 'Average US man' },
+      { category: 'human', id: 'female', customHeightCm: 162, label: 'Average US woman' },
+      { category: 'human', id: 'male', customHeightCm: 183, label: 'After +8 cm surgery' },
+      { category: 'human', id: 'male', customHeightCm: 173, label: 'Slouched' },
+    ],
+    toolActionTitle: 'See what 2 cm of posture and 8 cm of surgery actually look like',
+    toolActionDescription:
+      'The visualiser above is preloaded with the average US man (175 cm), the average US woman (162 cm), a slouched 173 cm figure and a 183 cm figure showing the typical 8 cm surgical gain. Add your own height and compare it against the numbers in this article.',
+    comparisonTable: {
+      caption: 'The honest summary: what works, what does not, and for whom. "While growing" means while the growth plates are still open; "adults" means after they have fused.',
+      headers: ['Method', 'While still growing', 'As an adult', 'What it actually does'],
+      rows: [
+        ['Good sleep (8–10 hrs)', 'Yes — helps reach genetic potential', 'No height gain', 'Growth hormone is released in pulses during deep sleep; poor sleep can hold growth back'],
+        ['Balanced nutrition', 'Yes — deficiencies stunt growth', 'No height gain', 'Protein, calcium, vitamin D, zinc and iron let you reach your potential; extra beyond need adds nothing'],
+        ['Treating medical conditions', 'Yes — can restore normal growth', 'No height gain', 'Thyroid, coeliac and hormone problems can slow growth; a doctor can treat them'],
+        ['Stretching / hanging', 'No bone-length gain', 'No bone-length gain', 'Spinal traction adds a few millimetres for about an hour, then the discs recompress'],
+        ['Basketball / swimming', 'No bone-length gain', 'No bone-length gain', 'Tall players are selected for height, not made taller by the sport'],
+        ['"Grow taller" supplements', 'No proven gain', 'No proven gain', 'Usually calcium, amino acids and herbs; no evidence they add height in well-nourished people'],
+        ['HGH (growth hormone)', 'Prescription-only, for diagnosed deficiency', 'Not a height treatment', 'Given only for specific medical diagnoses; not for healthy short children or adults'],
+        ['Posture correction', 'Helps you stand at full height', 'Recovers 1–2 cm', 'Straightens the spine and pelvis to the height you already have — recovered, not grown'],
+        ['Shoe lifts / insoles', 'Adds apparent height at any age', 'Adds 2–5 cm, invisible', 'Raises your standing height without changing your body at all'],
+        ['Limb-lengthening surgery', 'Not done for cosmetic height in children', 'Adds real bone: ~8 cm typical', 'Cuts and gradually extends the femur; ~$125,000, ~6 months, real risks'],
+      ],
+    },
+    contentSections: [
+      {
+        id: 'the-growth-plate-rule',
+        heading: 'The Growth-Plate Rule: The One Fact That Decides Everything',
+        subheading: 'Your long bones grow from cartilage discs at their ends. When those discs fuse, growth stops — permanently.',
+        paragraphs: [
+          'Every honest answer to "how do I increase my height?" starts in the same place: your growth plates. A growth plate — the epiphyseal plate — is a disc of soft cartilage near each end of a long bone, like the thigh bone or shin bone. The cells in that disc multiply and are slowly replaced by bone, and that steady replacement is what makes the bone longer. It is the only mechanism by which a human being gets taller. There is no other one, and there is no way around it once it stops.',
+          'The plates close near the end of puberty, and the timing follows how far through puberty you are more closely than it follows your birthday. For girls, most plates fuse between roughly 14 and 16, usually within one to two years after the first menstrual period; KidsHealth puts the typical range at 13–15. For boys, most close between roughly 16 and 18, with KidsHealth giving 15–17. MRI studies put it in the same territory: nine in ten girls are closed by 15–18 and nine in ten boys by 17–20, with every girl closed by 19 and every boy by 21. The main driver of closure is estrogen — which girls make in larger amounts, and which boys convert from testosterone — so girls close about two years earlier than boys on average.',
+          'Once a plate has fused, that bone cannot grow any longer. The cartilage is replaced by a solid line of bone, and no amount of stretching, hanging, swimming, supplement-taking or wishful thinking reopens it. This is why the article is organised the way it is: everything that genuinely adds bone length only works while the plates are open, and everything an adult can do is either recovering height they already have, adding apparent height, or surgery. If you are a teenager wondering whether you still have growing left to do, the only reliable answer is a bone-age X-ray of the hand and wrist — a doctor can read it in minutes, and it is the only way to know for sure whether your plates are open.',
+        ],
+        callout: {
+          title: 'The fork in one sentence',
+          text: 'Plates open: sleep, nutrition and medical care can help you reach your full genetic height. Plates closed: no exercise, stretch, supplement or food adds a centimetre of bone. Everything after that is posture, footwear, clothing — or surgery.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'while-you-are-still-growing',
+        heading: 'While You Are Still Growing: Reaching Your Genetic Potential',
+        subheading: 'About 80% of height variation is inherited. The other 20% is where your choices live — and it is about not losing height, not gaining extra.',
+        paragraphs: [
+          'Genetics explains roughly 80% of the variation in height between people, according to twin and family studies. That sounds like a verdict, but it is better read as a range: your genes set a target, and the remaining 20% — nutrition, sleep and health during your growing years — decides whether you actually reach it. Nothing in this section pushes you past your genetic potential. It protects it.',
+          'Sleep is the first of the three. Growth hormone is released in pulses during deep sleep, which is why teenagers are advised to get 8–10 hours a night — not because an extra hour of sleep adds a centimetre directly, but because chronic short sleep can hold growth back. The same logic applies to nutrition: protein, calcium, vitamin D, zinc and iron are all needed for normal bone growth, and deficiencies in any of them can stunt it. A child who is malnourished grows more slowly; a child who is already well fed does not grow taller by eating more of anything. Milk does not make you taller unless you were deficient in what milk provides. The supplement industry sells the opposite story, but the evidence is clear: extra nutrients beyond requirement do not add height.',
+          'The third factor is the one people most often miss: treating medical conditions. Thyroid problems, coeliac disease, chronic illness and genuine growth-hormone deficiency can all slow growth, and all of them are treatable — but only if someone notices. A child who is much shorter than their parents, or whose growth has slowed sharply, should see a doctor. Growth hormone treatment exists, but it is prescription-only for specific diagnosed conditions, not a height booster for healthy short children. And no sport lengthens bones: tall basketball players are selected for height, not made taller by playing basketball, and the same applies to swimming, volleyball and every other sport that gets credited with it.',
+        ],
+        callout: {
+          title: 'What "reaching your potential" really means',
+          text: 'Good sleep, good food and good health do not make you taller than your genes intended. They stop you ending up shorter than your genes intended. That is a real and valuable gain — it is just not the gain the supplement adverts promise.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'what-does-not-work',
+        heading: "What Does Not Work: Stretching, Hanging, Sports and Supplements",
+        subheading: 'The most-searched methods are the least effective. Here is what the evidence actually says about each one.',
+        paragraphs: [
+          'Stretching and hanging are the most popular answers to this question on the internet, and the least supported. The claim is usually that hanging from a bar or doing a daily stretching routine decompresses the spine and permanently lengthens it. The first half is true and the second half is not. Spinal traction does add a few millimetres: one study found 25 minutes of lumbar traction raised stature by about 9 mm, against about 3 mm from simply lying down — and the gain faded within about an hour as the discs recompressed. No study shows a daily stretching program producing a lasting height gain. Yoga and Pilates improve flexibility and posture, which can make you stand at your full height, but they do not lengthen bones. The discs between your vertebrae compress through the day and rehydrate overnight, which is why you are about 2 cm taller in the morning than in the evening — and why any "gain" from hanging is gone by lunchtime.',
+          'The sports claim fails the same way. Basketball and swimming are constantly credited with making teenagers taller, but the arrow points the other way: tall children are picked for basketball teams and tall teenagers are drawn to swimming, because height helps in both sports. There is no evidence that playing either sport lengthens bones, and no mechanism by which it could — the growth plates respond to hormones and nutrition, not to jumping or arm strokes. The same applies to the inversion tables and "grow taller" devices sold online: they stretch the spine temporarily, exactly like hanging, and the millimetres they add are gone within the hour.',
+          '"Grow taller" supplements are the most expensive version of the same non-result. They are typically calcium, amino acids and herbs, sold with before-and-after photographs and no clinical evidence. In well-nourished people there is no evidence they increase height at all — and once the growth plates are fused, there is no mechanism by which they could. The honest competitors in this space say so plainly: after the plates fuse, no exercise, stretch, supplement or device will make you taller. The dishonest ones — the old-style pages claiming swimming, hanging and inversion can "permanently lengthen the spine" and add 1–2 inches in adulthood — are selling the exact misinformation this article exists to correct.',
+        ],
+        callout: {
+          title: 'The test for any height claim',
+          text: 'Ask two questions: does it claim to lengthen bone after the plates have fused, and does it have a study behind it? If the answer to the first is yes and the second is no, it is not a method — it is a sales pitch.',
+          type: 'tip',
+        },
+      },
+      {
+        id: 'what-adults-can-change',
+        heading: 'What Adults Can Still Change: Posture, the Morning Effect, and Apparent Height',
+        subheading: 'No new bone — but 1–2 cm of recovered height, 2 cm of morning height, and a few centimetres of footwear are real.',
+        paragraphs: [
+          'If your plates are closed, the largest honest gain available to you is posture — and it is a recovery, not a growth. Most adults do not stand at their full height: a forward head, rounded shoulders and a tilted pelvis can easily cost 1–2 cm, and some sources put the total recoverable height at up to 1–3 cm once pelvic and head position are corrected. Standing tall — ears over shoulders, shoulders over hips, chin level — restores the height you already have. The chart below shows what that looks like: the same person at 175 cm standing tall and at 173 cm slouched. The 2 cm difference is small on the chart, which is the point — it is real, it is free, and it is the whole of what posture can do. Strengthening the core and back muscles helps you hold it, and it is the one "height exercise" with genuine evidence behind it, because it changes how you stand, not how long your bones are.',
+          'The second adult effect is the morning one. You are about 2 cm taller in the morning than in the evening, because the discs in your spine compress under gravity through the day and rehydrate while you sleep lying down. Adults lose about 19 mm from morning to evening on average. That is why you should always measure yourself in the morning, standing barefoot against a wall, with a flat object on top of your head and your heels, buttocks and shoulders touching the wall — and why a height measured at 8 pm will reliably read lower than the same person measured at 8 am. Neither number is wrong; they are the same person at two points in the disc cycle.',
+          'Then there is apparent height — the part that needs no disclaimer because it makes no biological claim. Shoe lifts and insoles add 2–5 cm invisibly, and they are the only instant adult gain that actually exists. Beyond that, the honest tricks are visual: monochrome outfits and vertical lines make the eye read you as taller, a leaner physique looks taller at the same height, and well-fitted clothes beat baggy ones. None of this changes your body. All of it changes how tall you look, which — for most of the situations where people care about height — is the thing they actually wanted.',
+        ],
+        image: {
+          src: '/assets/blog/how-to-increase-height/posture-2cm.webp',
+          alt: 'Height comparison chart showing the same person standing tall at 175 cm next to the same person slouched at 173 cm — a 2 cm difference',
+          caption: 'What 2 cm of posture looks like: the same person at 175 cm standing tall and 173 cm slouched. That 2 cm is recovered height, not growth — but it is real, free, and yours to keep.',
+        },
+        callout: {
+          title: 'Measure in the morning',
+          text: 'Always measure barefoot, in the morning, against a wall. You are about 2 cm taller at 8 am than at 8 pm — so an evening measurement will always flatter the tape the wrong way.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'the-surgery-option',
+        heading: 'The Surgery Option: Limb Lengthening Is Real — and It Is Major Surgery',
+        subheading: 'The only adult method that adds real bone length. Typical gain about 8 cm. Typical cost about $125,000. Timeline about six months.',
+        paragraphs: [
+          'There is exactly one method that adds real bone length after the growth plates have closed: limb-lengthening, or stature-lengthening, surgery. A surgeon cuts the femur (thigh bone) or tibia (shin bone), inserts an internal magnetic rod, and extends the gap by about 1 mm a day while new bone forms in it. The Hospital for Special Surgery — the leading US centre for the procedure — says the most common gain from femur lengthening is 3 inches, about 8 cm, because that is how long the implanted rods extend. Repeating the procedure in the tibia can add another 2–3 inches, for a total of about 5–6 inches. A 2020 study of 795 patients found a mean gain of 6.7 cm per segment. The chart below shows what the typical 8 cm gain looks like on an average man: 175 cm before, 183 cm after.',
+          'The price matches the seriousness. HSS lists stature surgery at $125,000 for the femurs and $135,000 for the tibias, covering the surgery, hospital stay, implants, anaesthesia and follow-up visits until lengthening is complete. Across US centres the range is roughly $70,000–$150,000 per bone segment, with combined femur-and-tibia treatment reaching $173,000–$175,000 at some clinics; prices abroad are lower, but the procedure is the same. Insurance does not cover cosmetic height gain, so for purely cosmetic cases the bill is entirely out of pocket — and rod removal, about a year later, is a further cost on top.',
+          'The timeline and the risks are the part the adverts leave out. Lengthening at 1 mm a day means roughly two to three months of daily extension for a typical femur gain, then months of consolidation while the new bone hardens — about six months in total for 3 inches, with the rods removed at around twelve months. During that time you are on crutches, in daily physiotherapy, and largely unable to work normally. The risks are real: joint stiffness, infection, non-union (the new bone failing to harden), and nerve injury in about 9% of limbs in published cohorts. That is not a scare figure — it is the published rate, and it is why no responsible surgeon describes this as a shortcut. It is the only real adult option, and it is major orthopaedic surgery with a year of your life attached.',
+        ],
+        image: {
+          src: '/assets/blog/how-to-increase-height/surgery-8cm.webp',
+          alt: 'Height comparison chart showing an average man at 175 cm before limb-lengthening surgery and 183 cm after the typical 8 cm gain',
+          caption: 'What the typical surgical gain looks like: 175 cm before limb lengthening, 183 cm after the usual 8 cm femur gain. An illustration of the gain — not a real patient — and the cost, timeline and risks sit next to it in the text.',
+        },
+        callout: {
+          title: 'The surgery, in one line',
+          text: 'About 8 cm of real bone, about $125,000, about six months of recovery, and a roughly 9% nerve-injury rate per limb. If any of those four numbers surprises you, the procedure is not what the adverts suggested.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'how-tall-you-actually-are',
+        heading: 'How Tall You Actually Are: Measure Properly, Then Judge Against the Average',
+        subheading: 'Before chasing extra centimetres, get an honest baseline — most people are taller than they think, and the average is lower than the internet suggests.',
+        paragraphs: [
+          'A surprising amount of height anxiety is a measurement problem. Shoes add 2–3 cm, a slouch costs 1–2 cm, and an evening measurement reads about 2 cm lower than a morning one — so the same person can plausibly measure anywhere across a 5–7 cm range in a single day depending on how they do it. The honest method is the one in this site\'s measuring guide: barefoot, in the morning, back against a wall, heels, buttocks and shoulders touching it, a flat object resting on the crown of your head, and the mark read at eye level. Do it three mornings in a row and take the middle value. That is your height.',
+          'Then put it in context, because the context is kinder than the internet. The average US man, measured by the CDC\'s National Health and Nutrition Examination Survey, is about 5 feet 9 inches — roughly 175 cm. The average US woman is about 5 feet 4 inches — roughly 162 cm. The global averages are lower still: about 171 cm for men and 159 cm for women. The chart below draws the two US averages to scale, and the 13 cm gap between them is the normal, unremarkable difference between the sexes — the same gap this site\'s tall-woman/short-man article explores from the other side. If you are a 175 cm man, you are the average. If you are a 178 cm woman, you are taller than about 97% of women. Most people who search "how to increase height" are not short; they are average, measuring themselves in the evening, in shoes, against a feed full of 6-footers.',
+          'And height keeps changing after you stop growing — slowly, in the other direction. In a long-running study of 2,084 adults, height loss started at around 30; by 70, men had lost about 3 cm and women about 5 cm, and by 80 the losses were about 5 cm and 8 cm. The cause is the spine: discs thin, vertebrae compress, and posture deteriorates with age. Nutrition and exercise in adulthood do not add height, but they protect the height you have, by maintaining bone density and the muscle that holds you upright. The honest version of "how to increase height" for an adult is therefore a different question: how do I keep the height I have? Stand tall, stay strong, measure in the morning — and if your plates are still open, sleep, eat and see a doctor.',
+        ],
+        image: {
+          src: '/assets/blog/how-to-increase-height/average-man-vs-woman.webp',
+          alt: 'Height comparison chart showing the average US man at 175 cm next to the average US woman at 162 cm',
+          caption: 'The context scale: the average US man at 175 cm next to the average US woman at 162 cm. If you are 175 cm, you are the average — and most people searching for extra height already are.',
+        },
+        callout: {
+          title: 'Not medical advice',
+          text: 'This article is general information, not medical advice. A child who is much shorter than their parents, or a teenager worried about growth, should see a doctor — a bone-age X-ray is the only way to know whether the growth plates are still open.',
+          type: 'tip',
+        },
+      },
+    ],
+    faq: [
+      {
+        question: 'Can I increase my height after 18?',
+        answer:
+          'After 18, your growth plates are usually closing or closed — most boys close between 16 and 18, with every boy closed by 21 — so you cannot add bone length by any natural method. You can still recover 1–2 cm through posture, add 2–5 cm with shoe lifts, and appear taller with clothing choices. The only method that adds real bone after 18 is limb-lengthening surgery, typically about 8 cm at a cost of around $125,000. If you are 18 and still growing, a doctor can check with a bone-age X-ray whether your plates are still open.',
+      },
+      {
+        question: 'Can I grow taller after 21?',
+        answer:
+          'No. By 21 every boy in the MRI studies had fully closed growth plates at every site, and every girl by 19. Once the plates have fused into solid bone, no exercise, stretch, supplement or food can lengthen a bone. What you can still change after 21 is posture (1–2 cm recovered), footwear (2–5 cm with lifts), and — as major surgery — limb lengthening (about 8 cm typical gain).',
+      },
+      {
+        question: 'Does stretching make you taller?',
+        answer:
+          'Not permanently. Stretching and hanging decompress the spine by a few millimetres — one study found 25 minutes of lumbar traction added about 9 mm — but the gain fades within about an hour as the discs recompress. No study shows a daily stretching program producing a lasting height gain. Stretching improves flexibility and posture, which can help you stand at your full height, but it does not lengthen bones.',
+      },
+      {
+        question: 'Do height increase supplements work?',
+        answer:
+          'No, not in well-nourished people. "Grow taller" pills and powders are usually calcium, amino acids and herbs, and there is no evidence they increase height — and no mechanism by which they could once the growth plates have fused. Supplements only help growth if you were deficient in what they contain, and a normal diet already provides that. Growth hormone (HGH) is prescription-only for specific diagnosed deficiencies, not a height treatment for healthy people.',
+      },
+      {
+        question: 'Does milk help you grow taller?',
+        answer:
+          'Milk helps you reach your genetic height if you were deficient in what it provides — protein, calcium and vitamin D — but it does not make you taller than your genes intended. A well-nourished child gains nothing extra from more milk, and an adult gains nothing at all. The same applies to every food credited with height: nutrition matters by preventing deficiency, not by adding centimetres beyond your potential.',
+      },
+      {
+        question: 'Is limb-lengthening surgery worth it?',
+        answer:
+          'It is the only method that adds real bone length in adulthood — typically about 8 cm (3 inches) from femur lengthening — but it is major surgery: about $125,000 at the Hospital for Special Surgery, roughly six months of recovery for 3 inches with rods removed at about twelve months, daily physiotherapy, and a nerve-injury rate of about 9% of limbs in published cohorts. Insurance does not cover cosmetic height gain. Whether it is "worth it" is a personal decision, but it should be made with all four numbers in view, not just the 8 cm.',
+      },
+    ],
+    sources: [
+      {
+        title: 'How to Increase Height — Healthline',
+        url: 'https://www.healthline.com/health/how-to-increase-height',
+        description: 'The honest benchmark: genetics is the primary factor, no proven way to grow taller as an adult, sleep and nutrition matter during growth, supplements are useless once plates fuse.',
+      },
+      {
+        title: 'Growth Plates (for Parents) — KidsHealth',
+        url: 'https://kidshealth.org/en/parents/growth-plates.html',
+        description: 'Growth plates close near the end of puberty: usually 13–15 for girls and 15–17 for boys; after a plate closes, the bone is no longer growing.',
+      },
+      {
+        title: 'When Do Growth Plates Close in Girls and Boys? — ScienceInsights',
+        url: 'https://scienceinsights.org/when-do-growth-plates-close-in-girls-and-boys/',
+        description: 'MRI-based closure ages: half of girls closed 14–17, nine in ten by 15–18; half of boys 15–18, nine in ten by 17–20; all girls closed by 19, all boys by 21.',
+      },
+      {
+        title: 'Epiphyseal plate — Wikipedia',
+        url: 'https://en.wikipedia.org/wiki/Epiphyseal_plate',
+        description: 'Complete fusion as early as 12 for girls (most common 14–15) and 14 for boys (most common 15–17); all females fused by 18, all males by 19 in the cited study.',
+      },
+      {
+        title: 'Height Surgery (Leg Extension Surgery) FAQs — Hospital for Special Surgery',
+        url: 'https://www.hss.edu/health-library/conditions-and-treatments/frequently-asked-questions-about-stature-lengthening-surgery',
+        description: 'Most common gain 3 inches (8 cm) from femur lengthening, +2–3 inches more from tibia; cost $125,000 femurs / $135,000 tibias; updated August 2026, re-checked 2026-11-29.',
+      },
+      {
+        title: 'How Much Does Limb Lengthening Surgery Cost? — ThePricer',
+        url: 'https://www.thepricer.org/how-much-does-limb-lengthening-surgery-cost/',
+        description: 'Second source for HSS pricing ($125,000 femurs, $135,000 tibias) and the US range of about $84,000–$135,000 per segment; typical gain 3 inches / 8 cm.',
+      },
+      {
+        title: 'How to Grow Taller — BioPhytoPharm',
+        url: 'https://biophytopharm.com/how-to-grow-taller/',
+        description: 'Unusually honest competitor: after the plates fuse, no exercise, stretch, supplement or device will make you taller; genetics ~80%, posture + lifts + clothing section.',
+      },
+      {
+        title: 'Does Stretching Make You Taller? — GetFitCraft',
+        url: 'https://getfitcraft.com/blog/does-stretching-make-you-taller',
+        description: 'Genetics ~80% of height variation (Silventoinen et al., 2003); traction adds millimetres briefly; morning-vs-evening ~2 cm; height loss with age (Sorkin et al., 1999).',
+      },
+      {
+        title: 'Is It Possible to Increase Your Height After 18? — Beste24',
+        url: 'https://www.beste24.com/blog/is-it-possible-to-increase-your-height-after-18',
+        description: 'Honest evidence summary with a works/doesn\'t-work table; posture recovers 1–2 cm; supplements do not work once plates are fused.',
+      },
+      {
+        title: 'Can Stretching Help in Increasing Height? — Doctor Taller',
+        url: 'https://doctortaller.com/blogs/exercises/can-stretching-help-in-increasing-height',
+        description: '25 minutes of lumbar traction raised stature ~9 mm vs ~3 mm lying down, fading within about an hour; no lasting gain from a stretching program.',
+      },
+    ],
+    relatedSlugs: ['what-does-5ft10-look-like', 'is-6-feet-rare-height-percentiles', 'what-is-considered-tall-for-a-woman', 'tall-woman-short-man-height-comparison', 'how-to-measure-your-height-accurately', 'average-height-teenage-boy-by-age'],
+  },
 ];
 
