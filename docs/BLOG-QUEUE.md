@@ -86,3 +86,21 @@ Source: `~/workspace/user/files/relatedQueries__2.csv` — Related queries for
 Evergreen gap: no HowHeight article yet answers "how to increase height".
 
 - [x] #40 `how-to-increase-height` — How to Increase Height: What Actually Works (and What Doesn't) (guides) — from Trends data: "how to increase height" (relative interest 37) + "how to grow height" (19); note: article must be honest about growth plates / age limits, posture, sleep and nutrition — no miracle-cure claims — published 2026-11-29 (with 3 site-rendered screenshots)
+
+## Ranked queue (from fresh keyword research, 2026-11-29 — approved by user 2026-12-01)
+
+Source: `~/workspace/research_notes/howheight-next-queue-20261129.md` — every anchor
+figure verified against 2+ independent sources; US-first (no India topics, per
+the 2026-11-06 direction). These run AFTER the 4 unchecked backlog topics above
+(demon-slayer Dec 2, shaq Dec 5, ceiling Dec 8, couple guide Dec 11). Each topic
+still gets its own fresh keyword pass before writing (standing instruction
+2026-10-28).
+
+- [ ] #41 `taylor-swift-height-comparison` — Taylor Swift's Height (5'10") vs Travis Kelce (6'5") & Sabrina Carpenter (5'0"), Visualized (celebrities) — Swift must be shown as the 178–180 cm range (she has given both figures herself); Kelce 196 cm, Carpenter 152 cm; same click-capture play as #38 Zendaya / #39 Brad Pitt
+- [ ] #42 `attack-on-titan-character-heights` — Attack on Titan Character Heights Compared: Eren, Levi, Erwin & the Titans Visualized (anime) — Year 850 baseline (Eren/Mikasa 170, Levi 160, Erwin 188, Historia 145); post-skip figures in text; Titans need the 1:10-scale approach from #30; new AoT game launches Dec 2026
+- [ ] #43 `naruto-character-heights` — Naruto Character Heights: Team 7 Then & Now, Visualized (anime) — Part 2 baseline (Naruto 166 → adult 180, Sasuke 168 → 182, Kakashi 181, Jiraiya 191, Jugo 202); growth-story hook
+- [ ] #44 `statue-of-liberty-height-vs-human` — Statue of Liberty Height vs Human: 93 m or 46 m? Settled & Visualized (objects) — NPS figures: 93 m ground-to-torch, statue alone 46 m; the most-often-misquoted landmark figure; 1:10-scale screenshots like #30
+- [ ] #45 `burj-khalifa-height-vs-human` — Burj Khalifa Height vs Human: The World's Tallest Building Visualized (objects) — 828 m, CTBUH-certified; cross-link #30 Eiffel and #44 Statue of Liberty
+- [ ] #46 `average-height-by-age` — Average Height by Age: Child Growth Chart, Birth to 18 (guides) — CDC growth-chart ranges only; present ranges/percentiles, never a prediction for an individual child; #40 honesty rules apply
+- [ ] #47 `what-does-5ft11-look-like` — What Does 5'11" (180 cm) Look Like? Real-World Visual Height Guide (scale) — spin-off between #5 (5'10") and `what-does-6-feet-look-like`; same format as #5
+- [ ] #48 `sabrina-carpenter-height-comparison` — Sabrina Carpenter's Height (5'0") vs Pop's Tallest, Visualized (celebrities) — Carpenter 152 cm vs Swift 178, Grande 160, average US woman 161; ONLY if #41 ran first (it carries the Swift/Carpenter comparison) — otherwise fold Carpenter into #41 and promote the next idea instead
