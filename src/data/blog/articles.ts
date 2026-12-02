@@ -8519,5 +8519,244 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     ],
     relatedSlugs: ['what-does-5ft10-look-like', 'is-6-feet-rare-height-percentiles', 'what-is-considered-tall-for-a-woman', 'tall-woman-short-man-height-comparison', 'how-to-measure-your-height-accurately', 'average-height-teenage-boy-by-age'],
   },
+  {
+    slug: 'demon-slayer-character-heights',
+    title: 'Demon Slayer Character Heights Compared: Tanjiro, Nezuko, the Hashira & the Demons, Visualized',
+    h1: "Demon Slayer Character Heights: the Hero Is 5'5\" — and the Tallest Hashira Is 7'2½\"",
+    description:
+      "How tall is Tanjiro Kamado? 165 cm (5'5\") — shorter than the average man. Gyomei Himejima, the Stone Hashira, is 220 cm (7'2½\"), taller than a standard doorway. Every main Demon Slayer character height, from Shinobu at 151 cm to the demons Kokushibo and Akaza, verified from the official fanbooks and drawn to scale.",
+    category: 'anime',
+    author: SITE_AUTHOR,
+    publishedDate: '2026-12-02T09:00:00Z',
+    updatedDate: '2026-12-02T09:00:00Z',
+    readingTimeMinutes: 8,
+    quickAnswer: {
+      summary:
+        'Tanjiro Kamado is 165 cm (5\'5"), which makes the hero of Demon Slayer shorter than the average US man (175 cm) — and almost the same height as his two best friends, Zenitsu at 164.5 cm and Inosuke at 164 cm. His sister Nezuko is 153 cm (5\'0"). At the other end of the cast, the Stone Hashira Gyomei Himejima is 220 cm (7\'2½"), the tallest character in the series and taller than a standard 210 cm doorway. The nine Hashira alone span 69 cm, from Shinobu Kocho at 151 cm to Gyomei at 220 cm. All figures below come from the official Demon Slayer fanbooks, not from the anime\'s stylised proportions.',
+      keyTakeaway:
+        'Demon Slayer\'s heroes are deliberately ordinary-sized: Tanjiro, Zenitsu and Inosuke are all within 1 cm of each other at about 165 cm, below the 175 cm average man. The size in this series lives with the Hashira and the demons — Gyomei at 220 cm towers 45 cm over the average man, and even the shortest Hashira, Shinobu at 151 cm, is one of the smallest characters in the whole cast.',
+      dataPoints: [
+        { label: 'Tanjiro Kamado', value: '165 cm (5\'5") — grew from 156 cm at the story\'s start' },
+        { label: 'Gyomei Himejima (tallest)', value: '220 cm (7\'2½") — Stone Hashira, 10 cm taller than a standard door' },
+        { label: 'Shinobu Kocho (shortest Hashira)', value: '151 cm (4\'11½") — 69 cm below Gyomei' },
+        { label: 'The 1 cm trio', value: 'Tanjiro 165, Zenitsu 164.5, Inosuke 164 — all round to 5\'5"' },
+        { label: 'Average US man (for scale)', value: '175 cm (5\'9") — 10 cm taller than Tanjiro' },
+        { label: 'Infinity Castle (2025 film)', value: 'Highest-grossing Japanese film of all time worldwide, about $793 million' },
+      ],
+    },
+    featuredEntities: [
+      { category: 'human', id: 'male', customHeightCm: 165, label: 'Tanjiro Kamado' },
+      { category: 'human', id: 'female', customHeightCm: 153, label: 'Nezuko Kamado' },
+      { category: 'human', id: 'male', customHeightCm: 220, label: 'Gyomei Himejima' },
+      { category: 'human', id: 'female', customHeightCm: 151, label: 'Shinobu Kocho' },
+    ],
+    toolActionTitle: 'Compare the Demon Slayer cast against your own height',
+    toolActionDescription:
+      'The visualiser above is preloaded with Tanjiro (165 cm), Nezuko (153 cm), Gyomei (220 cm) and Shinobu (151 cm). Add your own height and see where you land next to the hero, the smallest Hashira and the tallest character in the series.',
+    comparisonTable: {
+      caption: 'Every verified height in this article, tallest first. Heights are the official fanbook figures; "unlisted" means no official figure exists.',
+      headers: ['Character', 'Height (cm)', 'Height (ft/in)', 'Role'],
+      rows: [
+        ['Gyomei Himejima', '220', "7'2½\"", 'Stone Hashira — tallest in the series'],
+        ['Tengen Uzui', '198', "6'6\"", 'Sound Hashira'],
+        ['Kokushibo', '190.5', "6'3\"", 'Upper Rank One demon'],
+        ['Yoriichi Tsugikuni', '190', "6'3\"", 'Legendary swordsman, Kokushibo\'s brother'],
+        ['Doma', '187', "6'1½\"", 'Upper Rank Two demon'],
+        ['Genya Shinazugawa', '180', "5'11\"", 'Demon Slayer, Tanjiro\'s ally'],
+        ['Muzan Kibutsuji', '179', "5'10½\"", 'Demon King (form can change)'],
+        ['Kyojuro Rengoku', '177', "5'10\"", 'Flame Hashira'],
+        ['Giyu Tomioka', '176', "5'9\"", 'Water Hashira'],
+        ['Akaza', '173', "5'8\"", 'Upper Rank Three demon'],
+        ['Enmu', '168', "5'6\"", 'Lower Rank One demon'],
+        ['Tanjiro Kamado', '165', "5'5\"", 'Hero — grew from 156 cm'],
+        ['Zenitsu Agatsuma', '164.5', "5'4¾\"", 'Thunder Breathing swordsman'],
+        ['Inosuke Hashibira', '164', "5'4½\"", 'Beast Breathing swordsman'],
+        ['Muichiro Tokito', '160', "5'3\"", 'Mist Hashira, youngest Hashira'],
+        ['Kanao Tsuyuri', '156', "5'1\"", 'Demon Slayer, Tsuguko of Shinobu'],
+        ['Nezuko Kamado', '153', "5'0\"", 'Tanjiro\'s sister, demon'],
+        ['Shinobu Kocho', '151', "4'11½\"", 'Insect Hashira — shortest Hashira'],
+        ['Rui', '135', "4'5\"", 'Lower Rank Five demon — shortest listed'],
+        ['Gyokko', '150–170', "4'11\"–5'7\"", 'Upper Rank Five (in-pot form range)'],
+        ['Daki / Gyutaro', 'Unlisted', '—', 'Upper Rank Six — no official figure'],
+      ],
+    },
+    contentSections: [
+      {
+        id: 'the-main-quartet',
+        heading: 'The Main Quartet: the Hero Is Shorter Than You',
+        subheading: 'Tanjiro, Zenitsu and Inosuke are within 1 cm of each other — and all three are below the average man.',
+        paragraphs: [
+          'The first surprise in the official numbers is how ordinary the heroes are. Tanjiro Kamado is 165 cm (5\'5"), Zenitsu Agatsuma is 164.5 cm (5\'4¾") and Inosuke Hashibira is 164 cm (5\'4½") — a spread of just 1 cm across the three boys who carry the story. All three round to 5\'5", and all three are shorter than the average US man, who measures about 175 cm (5\'9") in the CDC\'s national survey. The chart below makes the point visually: the four friends stand in a near-flat line, and the average man beside them is clearly taller than every one of them.',
+          'Tanjiro did not start at 165 cm. At the beginning of the story he was 156 cm, and he grew to 165 cm after his training and joining the Demon Slayer Corps — a 9 cm growth spurt that matches his age in the story, roughly 15 for most of the series. It is a small, human detail that the official profiles bother to record, and it is why the hero reads as a teenager who is still growing rather than a finished adult. Nezuko, his younger sister, is 153 cm (5\'0"), 12 cm shorter than her brother — and 3 cm shorter than Kanao Tsuyuri at 156 cm, the other young swordswoman in their circle.',
+          'There is a deliberate design choice hiding in these numbers. Shonen heroes are usually drawn larger than life, and the anime\'s dramatic angles make Tanjiro look tall on screen. The canon figures say the opposite: the boy who fights demons is a head shorter than the average adult man, and his two best friends are the same. It is part of why the fights feel like underdog fights. When Tanjiro faces a Hashira or an Upper Rank demon, he is not just outmatched in skill — he is giving away 10 to 55 cm of height, and the camera has to work to hide it.',
+        ],
+        image: {
+          src: '/assets/blog/demon-slayer-character-heights/main-quartet.webp',
+          alt: 'Height comparison chart showing Nezuko Kamado at 153 cm, Inosuke Hashibira at 164 cm, Zenitsu Agatsuma at 165 cm, Tanjiro Kamado at 165 cm and the average man at 175 cm',
+          caption: 'The main quartet against the average man: Nezuko 153 cm, Inosuke 164 cm, Zenitsu 165 cm, Tanjiro 165 cm — and the average man at 175 cm is taller than all four. Zenitsu\'s canon 164.5 cm is shown as 165 cm on the chart; half a centimetre is invisible at this scale.',
+        },
+        callout: {
+          title: 'The 1 cm trio',
+          text: 'Tanjiro 165, Zenitsu 164.5, Inosuke 164. Three heroes, one centimetre between them — and all three below the 175 cm average man. If you are 165 cm, you are exactly Tanjiro\'s height.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'the-hashira',
+        heading: 'The Hashira: 69 cm From the Shortest to the Tallest',
+        subheading: 'No group in the series has a wider height range than the nine Hashira — and the extremes are the story.',
+        paragraphs: [
+          'The Hashira, the nine elite swordsmen of the Demon Slayer Corps, hold the widest height range of any group in the series: 69 cm from Shinobu Kocho at 151 cm to Gyomei Himejima at 220 cm. That is more than two feet of difference inside a single rank of colleagues who fight side by side. The chart below draws five of them to scale, and the staircase it makes — 151, 160, 177, 198, 220 — is the single most dramatic height comparison in the whole series.',
+          'At the top sits Gyomei Himejima, the Stone Hashira, at 220 cm (7\'2½"). He is not only the tallest Hashira but the tallest character in the entire series, and he is described in the official materials as the strongest of the Hashira — a rare case where the biggest character is also the most powerful. He is 22 cm taller than the second-tallest Hashira, Tengen Uzui, the Sound Hashira, at 198 cm (6\'6"). Then comes a cluster in the middle: Kyojuro Rengoku, the Flame Hashira, at 177 cm (5\'10"), and Giyu Tomioka, the Water Hashira, at 176 cm (5\'9") — both just above the average man, and both a full head below Tengen.',
+          'At the bottom of the Hashira ladder are the two youngest-looking members, and their heights are part of their characterisation. Muichiro Tokito, the Mist Hashira, is 160 cm (5\'3") — and at 14 he is the youngest Hashira ever appointed, so his height reads as youth rather than smallness. Shinobu Kocho, the Insect Hashira, is 151 cm (4\'11½"), the shortest Hashira and one of the shortest characters in the series. Her whole fighting style is built around the fact: she is too small and too light to behead a demon with a normal sword, so she fights with poison instead. Her height is not a footnote to her character — it is the reason her character fights the way she does.',
+        ],
+        image: {
+          src: '/assets/blog/demon-slayer-character-heights/hashira-range.webp',
+          alt: 'Height comparison chart showing Shinobu Kocho at 151 cm, Muichiro Tokito at 160 cm, Kyojuro Rengoku at 177 cm, Tengen Uzui at 198 cm and Gyomei Himejima at 220 cm',
+          caption: 'The Hashira staircase: Shinobu 151 cm, Muichiro 160 cm, Rengoku 177 cm, Tengen 198 cm, Gyomei 220 cm. The 69 cm from Shinobu to Gyomei is the widest range of any group in the series.',
+        },
+        callout: {
+          title: 'Height as character design',
+          text: 'Shinobu is 151 cm because her poison fighting style exists to solve being small. Gyomei is 220 cm because the strongest Hashira should look like a wall. In Demon Slayer, height is not random — it is part of how each character is written.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'gyomei-taller-than-door',
+        heading: 'Gyomei Is Taller Than Your Doorway',
+        subheading: 'At 220 cm, the Stone Hashira clears a standard 210 cm door frame by 10 cm — and towers 45 cm over the average man.',
+        paragraphs: [
+          'Gyomei Himejima at 220 cm is hard to picture until you put him next to something you walk through every day. A standard door is about 210 cm (6\'10") from floor to the top of the frame — and Gyomei is 10 cm taller than that. He would have to duck to walk through your front door, and he would have to duck through most doors in Japan, where the standard is the same. The chart below puts him next to the door and the average man, and the 45 cm gap between him and a 175 cm man is the whole story: Gyomei is roughly a head and a half taller than an ordinary person.',
+          'His size is matched by his weight: the official profile lists him at 130 kg (287 lbs), making him by far the heaviest Hashira — Tengen, the next tallest, is 95 kg. He is also 27, the oldest of the Hashira, and blind, which makes the combination stranger still: the largest, strongest and oldest Hashira fights without sight, using a flail-and-axe weapon on a chain. The height is not a gimmick on top of the character; it is the first thing anyone in the story notices about him, and the other Hashira are drawn looking up at him in every group scene.',
+          'For scale, 220 cm would make him one of the tallest players ever to play in the NBA — only a small group of players in league history, topped by Gheorghe Muresan and Manute Bol at 231 cm, have stood taller. The difference is that Gyomei is a swordsman in Taisho-era Japan, not a basketball player, so there is no court, no uniform and no crowd to normalise him. Put him in a modern street and he would be the tallest person most people had ever seen in real life. That is the point of the number: it is meant to feel impossible, and the official figure is what makes it a fact rather than an artistic exaggeration.',
+        ],
+        image: {
+          src: '/assets/blog/demon-slayer-character-heights/gyomei-vs-door.webp',
+          alt: 'Height comparison chart showing the average man at 175 cm, a standard door at 210 cm and Gyomei Himejima at 220 cm',
+          caption: 'The doorway test: the average man at 175 cm, a standard door at 210 cm, and Gyomei Himejima at 220 cm — 10 cm taller than the door frame and 45 cm taller than the average man.',
+        },
+        callout: {
+          title: '220 cm in context',
+          text: 'Gyomei is 45 cm taller than the average man, 10 cm taller than a standard doorway, and 11 cm short of the tallest players in NBA history (231 cm). He is the tallest character in the series by 22 cm.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'the-demons',
+        heading: 'The Demons: Tall, But Not the Tallest',
+        subheading: 'The Upper Ranks are big — Kokushibo at 190.5 cm, Doma at 187 cm — but none of them comes close to Gyomei.',
+        paragraphs: [
+          'The demons are tall, but the series is careful not to make them the tallest characters — that distinction stays with the humans. Kokushibo, Upper Rank One, is 190.5 cm (6\'3"), the tallest major demon, and exactly the same height as his twin brother Yoriichi Tsugikuni at 190 cm, the legendary swordsman who nearly killed Muzan centuries earlier. The half-centimetre between the brothers is the kind of detail only an official fanbook records, and it is a deliberate mirror: the strongest demon and the strongest slayer in history are the same size, and the fight between them is decided by skill, not reach.',
+          'Below Kokushibo, Doma, Upper Rank Two, is 187 cm (6\'1½"), and Muzan Kibutsuji himself — the Demon King, the origin of every demon in the series — is 179 cm (5\'10½") in his usual adult male form, though his height changes with his form and he has appeared as a woman and a child as well. Akaza, Upper Rank Three and the demon at the centre of the first Infinity Castle film, is 173 cm (5\'8") — deliberately average, and only 8 cm taller than Tanjiro. That is a storytelling choice: Akaza fights with superhuman martial arts, not with size, so his height is unremarkable and his speed is the threat. Enmu, Lower Rank One, is 168 cm (5\'6"), and the shortest listed demon is Rui, Lower Rank Five, at 135 cm (4\'5") — a child-sized demon whose smallness is part of what makes him disturbing.',
+          'Two demons have no usable number at all. Daki and Gyutaro, the Upper Rank Six siblings, have no official height listed in the fanbooks, and Gyokko, Upper Rank Five, is given only as a range — 150 to 170 cm — because the figure describes his form inside his pot, not a standing height. They are left out of the chart for that reason: a bar at a single number would claim a precision the sources do not provide. The table above lists them honestly, as unlisted and as a range, rather than inventing a figure to complete the set.',
+        ],
+        callout: {
+          title: 'The size hierarchy, in one line',
+          text: 'Gyomei (220 cm) is taller than every demon. Kokushibo (190.5 cm) is the tallest demon, and Akaza (173 cm) — the demon Tanjiro fights longest — is only 8 cm taller than Tanjiro himself.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'where-the-numbers-come-from',
+        heading: 'Where the Numbers Come From — and Why the Anime Looks Different',
+        subheading: 'The heights are from the official fanbooks, not from measuring the animation. That distinction matters.',
+        paragraphs: [
+          'Every height in this article comes from the two official fanbooks published by Shueisha and credited to the series creator, Koyoharu Gotouge: Kimetsu no Yaiba Official Fanbook: Kisatsutai Kenbunroku, released 4 July 2019, and Official Fanbook 2, released 4 February 2021 (published in English as Demon Slayer: Kimetsu no Yaiba — Corps Records in September 2023). The manga itself ran in Weekly Shonen Jump from February 2016 to May 2020 across 23 volumes, and the fanbooks are where the character statistics live — the manga and anime almost never state a height on screen. That is why different listicles disagree by a centimetre here and there: most of them are copying the same fanbook figures, but a few round 164.5 cm to 165 cm, or 220 cm to 7\'3" instead of 7\'2½". This article uses the fanbook figures exactly, and flags the roundings where they matter.',
+          'The anime, by studio Ufotable, is famous for its animation — and animation is not to scale. Characters are drawn larger or smaller from shot to shot for drama: Tanjiro looms over Nezuko in one frame and stands level with her in the next, and Gyomei is drawn to fill the frame whenever he appears. The fanbook numbers are the anchor that stops that from becoming guesswork. If a height in this article surprises you, it is almost always because the anime made someone look taller than the canon figure — Tanjiro included.',
+          'The timing is no accident, either. Demon Slayer: Kimetsu no Yaiba — The Movie: Infinity Castle, the first film in the trilogy adapting the final arc, premiered in Japan on 18 July 2025 and became the highest-grossing Japanese film of all time worldwide, at about $793 million — passing even Mugen Train, the 2020 film that held the record before it. It reached Netflix on 28 September 2026, with the remaining two films tentatively slated for 2027 and 2029. Akaza, the 173 cm demon from the section above, is the centre of that first film — which is why a character of deliberately average height is suddenly the most-searched Demon Slayer character of the year. The heights have not changed; the audience asking about them has grown enormously.',
+        ],
+        callout: {
+          title: 'A note on the sources',
+          text: 'Heights in this article are the official fanbook figures, cross-checked against at least two independent listings each. Where a figure is a range (Gyokko) or unlisted (Daki, Gyutaro), the table says so — no number has been invented to fill a gap.',
+          type: 'tip',
+        },
+      },
+      {
+        id: 'compare-yourself',
+        heading: 'How Tall Are You Next to the Demon Slayer Cast?',
+        subheading: 'Most readers land between Nezuko and Tanjiro — and almost everyone is shorter than Gyomei.',
+        paragraphs: [
+          'The quick way to use these numbers is to find your own place in the cast. If you are 175 cm, you are the average man in the charts above — 10 cm taller than Tanjiro, 22 cm shorter than Tengen, and 45 cm shorter than Gyomei. If you are 165 cm, you are exactly Tanjiro\'s height, and you share it with most of the series\' heroes. If you are 153 cm, you are Nezuko\'s height. And if you are 180 cm, taller than roughly three-quarters of US men, you are still 40 cm below Gyomei, and you would still need to look up at Tengen. The visualiser at the top of this article is preloaded with Tanjiro, Nezuko, Gyomei and Shinobu; add your own height and the comparison draws itself.',
+          'For fans of other anime, the comparisons are just as fun. Tanjiro at 165 cm is 9 cm shorter than Luffy from One Piece, who is 174 cm — the hero of the world\'s best-selling manga is a full head taller than the hero of Demon Slayer, and our One Piece character heights article draws that cast to the same scale. The Jujutsu Kaisen cast sits in between: Gojo is 190 cm and Yuji is 173 cm, so Tanjiro would be the shortest of the three shonen heroes. And the superhero article on this site shows the same pattern from the other side — comic-book heroes run from Wolverine at 160 cm to Thor at 198 cm, so Gyomei at 220 cm would tower over every Avenger as well.',
+          'The honest summary is the one the numbers keep repeating: Demon Slayer\'s heroes are ordinary-sized people doing extraordinary things, and the giants in the series are the exception, not the rule. Tanjiro is 165 cm. You are probably taller than him. Gyomei is 220 cm. You are almost certainly shorter than him. Everything in between is a cast drawn to a human scale — and that is exactly why the heights are worth measuring properly, instead of guessing from the animation.',
+        ],
+        callout: {
+          title: 'Try it yourself',
+          text: 'Add your height to the visualiser at the top of the page. If you are between 151 and 220 cm, there is a Demon Slayer character at almost exactly your height — and the chart will show you who.',
+          type: 'tip',
+        },
+      },
+    ],
+    faq: [
+      {
+        question: 'How tall is Tanjiro Kamado?',
+        answer:
+          'Tanjiro Kamado is 165 cm (5\'5") for most of the series. He started at 156 cm at the beginning of the story and grew to 165 cm after his training and joining the Demon Slayer Corps. That makes him 10 cm shorter than the average US man (175 cm), and almost exactly the same height as Zenitsu (164.5 cm) and Inosuke (164 cm).',
+      },
+      {
+        question: 'Who is the tallest Demon Slayer character?',
+        answer:
+          'Gyomei Himejima, the Stone Hashira, at 220 cm (7\'2½"). He is the tallest character in the entire series — 22 cm taller than the second-tallest Hashira, Tengen Uzui (198 cm), and 10 cm taller than a standard 210 cm doorway. He is also described as the strongest of the Hashira and is listed at 130 kg.',
+      },
+      {
+        question: 'How tall is Nezuko Kamado?',
+        answer:
+          'Nezuko Kamado is 153 cm (5\'0"), 12 cm shorter than her brother Tanjiro (165 cm). She is one of the shortest main characters in the series, 3 cm shorter than Kanao Tsuyuri (156 cm) and only 2 cm taller than Shinobu Kocho (151 cm), the shortest Hashira.',
+      },
+      {
+        question: 'How tall are the Hashira?',
+        answer:
+          'The nine Hashira span 69 cm, from Shinobu Kocho at 151 cm (4\'11½") to Gyomei Himejima at 220 cm (7\'2½"). In between: Muichiro Tokito 160 cm, Giyu Tomioka 176 cm, Kyojuro Rengoku 177 cm and Tengen Uzui 198 cm. It is the widest height range of any group in the series.',
+      },
+      {
+        question: 'How tall is Muzan Kibutsuji?',
+        answer:
+          'Muzan Kibutsuji is 179 cm (5\'10½") in his usual adult male form, according to the official fanbooks. His height is not fixed, though — he changes form at will and has appeared as a woman and a child, so 179 cm is the figure for the form he most often uses, not a permanent measurement.',
+      },
+      {
+        question: 'Are Demon Slayer character heights official?',
+        answer:
+          'Yes. The heights come from the two official fanbooks published by Shueisha and credited to creator Koyoharu Gotouge — Kisatsutai Kenbunroku (4 July 2019) and Official Fanbook 2 (4 February 2021). The anime itself rarely states heights, and its dramatic angles make characters look taller or shorter than the canon figures, which is why this article uses the fanbook numbers and cross-checks each one against at least two independent listings.',
+      },
+    ],
+    sources: [
+      {
+        title: 'Demon Slayer Characters: Ages, Birthdays, And Heights — GameRant',
+        url: 'https://gamerant.com/demon-slayer-every-character-age-height-birthday/',
+        description: 'Updated May 2026 character table: Tanjiro 165 cm, Nezuko 153 cm, Gyomei 220 cm, Shinobu 151 cm, with ages and birthdays from the official profiles.',
+      },
+      {
+        title: 'Demon Slayer: Age, Height, & Birthdays Of All Characters — DualShockers',
+        url: 'https://www.dualshockers.com/demon-slayer-characters-age-height-birthdays/',
+        description: 'Full cast table: Tanjiro 165 cm, Gyomei 220 cm, Yoriichi 190 cm; confirms the main-cast and Hashira figures independently.',
+      },
+      {
+        title: 'Demon Slayer Characters List | Names, Heights, Birthdays & Profile Summary — Oricon',
+        url: 'https://us.oricon-group.com/news/5573/2/',
+        description: 'Official-site character profiles: Gyomei 220 cm, 130 kg, Stone Hashira and strongest of the Hashira; Tanjiro 165 cm, grown from 156 cm.',
+      },
+      {
+        title: 'Demon Slayer Heights – All Characters, Tallest to Shortest — HeightComparison3D',
+        url: 'https://heightcomparison3d.com/characters/demon-slayer',
+        description: 'Tallest-to-shortest ranking of 25 entries with fanbook sourcing explained; confirms Doma 187 cm, Kokushibo 190 cm, Akaza 173 cm, Genya 180 cm, Rui 135 cm as the shortest listed.',
+      },
+      {
+        title: 'Gyomei Himejima: Stone Pillar — Tokyo Otaku Mode (Otapedia)',
+        url: 'https://otakumode.com/otapedia/anime/kimetsu_no_yaiba_demon_slayer/gyomei_himejima',
+        description: 'Gyomei profile: 220 cm, Stone Pillar, considered the strongest of the Pillars and the tallest of all the Pillars.',
+      },
+      {
+        title: '1st Demon Slayer: Infinity Castle Film Becomes Highest-Grossing Japanese Film Ever Globally — Anime News Network',
+        url: 'https://www.animenewsnetwork.com/news/2025-09-21/1st-demon-slayer-infinity-castle-film-becomes-highest-grossing-japanese-film-ever-globally/.229058',
+        description: 'Infinity Castle at about $555 million worldwide as of 21 September 2025, already the highest-grossing anime and Japanese film ever; first anime to top the US box office two straight weekends.',
+      },
+      {
+        title: 'Demon Slayer: Infinity Castle Hits Netflix September 28 — NerdBlocks',
+        url: 'https://nerdblocks.org/demon-slayer-infinity-castle-netflix-release-date-september-28/',
+        description: 'Netflix streaming date 28 September 2026; film grossed over $800 million worldwide, highest-grossing Japanese film in history; trilogy parts tentatively slated 2027 and 2029.',
+      },
+    ],
+    relatedSlugs: ['one-piece-anime-character-heights', 'jujutsu-kaisen-character-heights', 'superhero-heights-compared', 'video-game-character-heights', 'what-does-5ft10-look-like', 'is-6-feet-rare-height-percentiles'],
+  },
 ];
 
