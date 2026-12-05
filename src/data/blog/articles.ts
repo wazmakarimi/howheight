@@ -8758,5 +8758,259 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     ],
     relatedSlugs: ['one-piece-anime-character-heights', 'jujutsu-kaisen-character-heights', 'superhero-heights-compared', 'video-game-character-heights', 'what-does-5ft10-look-like', 'is-6-feet-rare-height-percentiles'],
   },
+  {
+    slug: 'shaq-vs-average-man-height',
+    title: "Shaq vs Average Man: Shaquille O'Neal's Height (7'1\") Compared to the Tallest NBA Players Ever, Visualized",
+    h1: "Shaq Is 7'1\" (216 cm) — 41 cm Taller Than the Average Man, and Still Not the Tallest in NBA History",
+    description:
+      "How tall is Shaquille O'Neal? 216 cm (7'1\") — 41 cm taller than the average US man (175 cm), 6 cm taller than a standard doorway, and about 15 cm taller than the average NBA player. But more than 30 players in NBA history were listed taller than Shaq, topped by Gheorghe Muresan and Manute Bol at 231 cm (7'7\"). Every figure verified and drawn to scale.",
+    category: 'sports',
+    author: SITE_AUTHOR,
+    publishedDate: '2026-12-05T09:00:00Z',
+    updatedDate: '2026-12-05T09:00:00Z',
+    readingTimeMinutes: 8,
+    quickAnswer: {
+      summary:
+        'Shaquille O\'Neal is 216 cm (7\'1"), listed at 325 lbs (147 kg) during his playing career. That makes him 40.7 cm (16 in) taller than the average US man (175.3 cm) and about 15 cm taller than the average NBA player (about 201 cm). He is also 6 cm taller than a standard 210 cm doorway, so he has to duck through most doors. And yet Shaq is nowhere near the tallest player in NBA history: Gheorghe Muresan and Manute Bol both stood 231 cm (7\'7"), a full 15 cm above him, and more than 30 players in league history were listed taller than Shaq. In the 2026–27 season, Tacko Fall (229 cm) is the tallest active player, with Victor Wembanyama and Zach Edey tied at 224 cm.',
+      keyTakeaway:
+        'Shaq feels like the biggest player ever because he combined 216 cm of height with 147 kg of bulk — but height alone was never his record. Muresan and Bol were 15 cm taller, Yao Ming was 13 cm taller, and even today\'s tallest active player, Tacko Fall, is 13 cm taller than Shaq. Shaq\'s dominance came from size plus skill, not from being the tallest man on the court.',
+      dataPoints: [
+        { label: "Shaquille O'Neal", value: "216 cm (7'1\") — 325 lbs (147 kg) playing weight" },
+        { label: 'Average US man', value: '175.3 cm (5\'9") — Shaq is 40.7 cm taller' },
+        { label: 'Standard doorway', value: '210 cm — Shaq clears it by only 6 cm, so he ducks' },
+        { label: 'Average NBA player (2026–27)', value: 'About 201 cm (6\'7") — Shaq is about 15 cm taller' },
+        { label: 'Tallest ever (tie)', value: 'Gheorghe Muresan & Manute Bol — 231 cm (7\'7"), 15 cm above Shaq' },
+        { label: 'Tallest active player (2026–27)', value: 'Tacko Fall — 229 cm (7\'6"); Wembanyama & Edey tied at 224 cm' },
+      ],
+    },
+    featuredEntities: [
+      { category: 'human', id: 'male', customHeightCm: 175, label: 'Average Man' },
+      { category: 'human', id: 'male', customHeightCm: 216, label: "Shaquille O'Neal" },
+      { category: 'human', id: 'male', customHeightCm: 229, label: 'Yao Ming' },
+      { category: 'human', id: 'male', customHeightCm: 231, label: 'Gheorghe Muresan' },
+    ],
+    toolActionTitle: "Compare Shaq against your own height",
+    toolActionDescription:
+      "The visualiser above is preloaded with the average man (175 cm), Shaquille O'Neal (216 cm), Yao Ming (229 cm) and Gheorghe Muresan (231 cm). Add your own height and see where you land next to Shaq — and next to the giants who towered over him.",
+    comparisonTable: {
+      caption: 'The tallest players in NBA history against Shaq, the average NBA player and the average man. Heights are the standard NBA listings; "listed" means the figure printed on the roster, measured with shoes on for most of Shaq\'s era.',
+      headers: ['Player', 'Height (cm)', 'Height (ft/in)', 'Note'],
+      rows: [
+        ['Gheorghe Muresan', '231', "7'7\"", 'Tallest ever (tie) — Romania, 1993–2000'],
+        ['Manute Bol', '231', "7'7\"", 'Tallest ever (tie) — South Sudan, 1985–1995'],
+        ['Yao Ming', '229', "7'6\"", 'Hall of Fame, 8× All-Star — tallest Hall of Famer'],
+        ['Shawn Bradley', '229', "7'6\"", '1993–2005, second overall pick in 1993'],
+        ['Tacko Fall', '229', "7'6\"", 'Tallest active player, 2026–27 (76ers)'],
+        ['Slavko Vranes', '226', "7'5\"", 'Played one NBA game, 2004'],
+        ['Sim Bhullar', '226', "7'5\"", 'First player of Indian descent in the NBA'],
+        ['Chuck Nevitt', '226', "7'5\"", 'Tallest NBA champion ever (Lakers, 1985)'],
+        ['Victor Wembanyama', '224', "7'4\"", 'Tallest active star — tied with Zach Edey'],
+        ['Zach Edey', '224', "7'4\"", 'Tied with Wembanyama, 2026–27'],
+        ["Shaquille O'Neal", '216', "7'1\"", '4× champion, 2000 MVP, Hall of Fame 2016'],
+        ['Average NBA player (2026–27)', '201', "6'7\"", 'League-wide average from NBA.com rosters'],
+        ['Average US man', '175', "5'9\"", 'CDC NHANES, 175.3 cm — 41 cm below Shaq'],
+      ],
+    },
+    contentSections: [
+      {
+        id: 'shaq-vs-average-man',
+        heading: "Shaq vs the Average Man: a 41 cm Gap",
+        subheading: "At 216 cm, Shaq's head sits almost half a metre above the average man's — and the chart below makes that gap impossible to ignore.",
+        paragraphs: [
+          'Shaquille O\'Neal is listed at 7\'1" (216 cm), and the average US man measures 175.3 cm (5\'9") in the CDC\'s national health survey. The difference is 40.7 cm — about 16 inches, or roughly the length of a forearm. Put the two side by side and Shaq\'s eyes are level with a point well above the average man\'s head; his shoulders clear the other man\'s head entirely. The chart below draws the pair to scale, and the 41 cm step between them is the whole article in one picture.',
+          'The gap looks even bigger against the average woman, who measures 161.3 cm in the same CDC survey — Shaq is 54.7 cm taller than her, more than half a metre. It is the kind of difference that shows up in the famous photos of Shaq next to ordinary people: in the widely shared 2017 photo of him standing next to gymnast Simone Biles (142 cm), he towers 74 cm above her — more than two feet — and she reaches only to about his chest. Those photos are not trick angles. They are what a 41 cm gap actually looks like when you stop measuring it and start seeing it.',
+          'Shaq\'s listed 216 cm is the figure every source agrees on — Basketball-Reference, RealGM, FIBA and his Wikipedia profile all print 7\'1" (216 cm). There is a small footnote worth knowing: his 1992 draft measurements, taken barefoot, came in at about 7\'0.7", so his morning height is a fraction under the listed figure. That is normal NBA practice — listings from Shaq\'s era were taken with shoes on — and it changes nothing about the comparison: whether you use 216 cm or 215 cm, he is still 40 cm above the average man and still the most physically imposing centre of his generation.',
+        ],
+        image: {
+          src: '/assets/blog/shaq-vs-average-man-height/shaq-vs-man.webp',
+          alt: 'Height comparison chart showing the Average Man at 175 cm, Shaquille O\'Neal at 216 cm, Yao Ming at 229 cm and Gheorghe Muresan at 231 cm',
+          caption: "The headline comparison: the average man at 175 cm, Shaq at 216 cm — and the two men who towered over Shaq, Yao Ming at 229 cm and Gheorghe Muresan at 231 cm. Shaq is 41 cm above the average man and 15 cm below Muresan.",
+        },
+        callout: {
+          title: '41 cm, in everyday terms',
+          text: 'Shaq is 40.7 cm taller than the average man — about the length of a standard school ruler and a bit more. He is 54.7 cm taller than the average woman, and 74 cm taller than Simone Biles (142 cm).',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'shaq-has-to-duck',
+        heading: 'Shaq Has to Duck: He Is Taller Than Your Doorway',
+        subheading: 'A standard door is 210 cm. Shaq is 216 cm. Every doorway in his life is 6 cm too short.',
+        paragraphs: [
+          'The most relatable way to feel Shaq\'s height is to stand in your own doorway. A standard interior door in the US is 80 inches tall — about 203 cm for the door itself, with the frame reaching roughly 210 cm (6\'10") from floor to the top of the opening. Shaq, at 216 cm, is 6 cm taller than that frame. He cannot walk through a normal doorway upright; he has to dip his head, every time, in every house, hotel and arena corridor he has ever entered. The chart below puts him next to the door and the average man, and the 6 cm by which he clears the frame is the smallest gap in this article — and the one that affects his daily life the most.',
+          'It is also the gap that separates Shaq from the giants above him. Muresan and Bol, at 231 cm, clear a standard door by 21 cm — they would have to duck much further, and in many older buildings they would have to turn sideways or crouch. Yao Ming at 229 cm is in the same position. Shaq\'s 6 cm is a nuisance; their 21 cm is a design problem. Cars, aeroplane seats, beds and shower heads are all built for people under 200 cm, and every one of these players has spent a career negotiating a world that was not measured for them.',
+          'Our human vs door height article draws the same test for an ordinary person — the average man at 175 cm walks under a 210 cm door with 35 cm to spare. Shaq has 6 cm of deficit instead of 35 cm of clearance, a swing of 41 cm that is exactly the gap between him and the average man. It is the same number, measured against a different object, and it is why the doorway test is the most honest way to explain Shaq\'s height to anyone who has never stood next to him.',
+        ],
+        image: {
+          src: '/assets/blog/shaq-vs-average-man-height/shaq-vs-door.webp',
+          alt: 'Height comparison chart showing the Average Man at 175 cm, a Standard Door at 210 cm and Shaquille O\'Neal at 216 cm',
+          caption: 'The doorway test: the average man at 175 cm clears a 210 cm door with 35 cm to spare. Shaq at 216 cm is 6 cm taller than the frame — he has to duck through every standard doorway.',
+        },
+        callout: {
+          title: 'The 6 cm rule',
+          text: 'Shaq is 6 cm taller than a standard 210 cm door frame. Muresan and Bol, at 231 cm, clear it by 21 cm. If you are under 200 cm, every door in your life was built with room to spare.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'giants-above-shaq',
+        heading: 'The Giants Above Shaq: More Than 30 Players Were Taller',
+        subheading: 'Shaq is not even in the top 30 tallest players in NBA history — and the two men at the top were both drafted by the same team.',
+        paragraphs: [
+          'Here is the surprise that makes this article worth writing: Shaquille O\'Neal, the most physically dominant centre of his era, is not close to the tallest player in NBA history. Thirty-one players have been listed at 7\'3" (221 cm) or taller, and Shaq, at 7\'1", sits below all of them — plus the group listed at 7\'2". The table above ranks the top of that list, and Shaq appears in it only at the bottom, below ten men who stood taller than him.',
+          'At the very top, tied at 231 cm (7\'7"), are Gheorghe Muresan and Manute Bol — and both were drafted by the same team, the Washington Bullets. Muresan, a Romanian centre drafted in 1993, won the NBA Most Improved Player award in 1996 and led the league in field-goal percentage in back-to-back seasons. Bol, from South Sudan, drafted in 1985, led the league in blocked shots twice and was named to the All-Defensive Second Team in 1986. They were team-mates in Washington in the 1990s, and in the 1987–88 season Bol played alongside Muggsy Bogues — the shortest player in NBA history at 160 cm (5\'3") — giving the Bullets the tallest and shortest players in league history on the same roster, 71 cm apart.',
+          'The next tier down is 229 cm (7\'6"): Yao Ming, Shawn Bradley and Tacko Fall. Yao is the most decorated of the three — the tallest player ever inducted into the Hall of Fame, an eight-time All-Star and the first overall pick in 2002. Bradley, the second overall pick in 1993, played 12 seasons. Fall, who returned to the NBA with the Philadelphia 76ers for the 2026–27 season, is the tallest active player in the league today. Below them, at 226 cm (7\'5"), sit Slavko Vranes — who played exactly one NBA game — Sim Bhullar, the first player of Indian descent in the NBA, and Chuck Nevitt, the tallest NBA champion in history with the 1985 Lakers. Then come the 224 cm (7\'4") group, including Mark Eaton, Ralph Sampson, Rik Smits, Boban Marjanovic — and today\'s two young giants, Victor Wembanyama and Zach Edey.',
+          'The honest summary is that height alone never made a great player. Muresan and Bol were taller than Shaq by 15 cm, and neither came close to his career: four championships, the 2000 MVP award, three Finals MVP awards, 15 All-Star selections, 28,596 career points and a place in the Hall of Fame in 2016. Shaq was not the tallest centre of his era. He was the heaviest, the strongest and the most unstoppable — and that combination, not the raw centimetres, is what the record books remember.',
+        ],
+        callout: {
+          title: '31 players, one team',
+          text: 'Thirty-one players in NBA history have been listed at 7\'3" or taller. The two tallest — Muresan and Bol, both 231 cm — were both drafted by the Washington Bullets, who also rostered the shortest player ever, Muggsy Bogues at 160 cm.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'tallest-active-players',
+        heading: "Today's Giants: Tacko Fall Is Back, and Wemby Is Only Joint-Second",
+        subheading: 'The tallest active player in the 2026–27 season is not Victor Wembanyama — it is a 229 cm returnee, and the 224 cm tie behind him is the future of the league.',
+        paragraphs: [
+          'The tallest-player conversation changes every season, and the 2026–27 season changed it more than most. Tacko Fall, listed at 229 cm (7\'6"), returned to the NBA with the Philadelphia 76ers, making him the tallest active player in the league — 13 cm taller than Shaq, and the only active player above 224 cm. Fall first entered the league with the Boston Celtics in 2019 and became a cult favourite precisely because of his size; his return puts a 229 cm player back on an NBA roster for the first time in several years.',
+          'Behind him, Victor Wembanyama of the San Antonio Spurs and Zach Edey of the Memphis Grizzlies are tied at 224 cm (7\'4") — the two tallest active stars, and the two players most often called the future of the position. Wembanyama, the first overall pick in 2023, was measured at 7\'3½" barefoot before the draft and is listed at 7\'4"; Edey, drafted in 2024, was listed at 7\'3" in his first season and moved up to 7\'4" for 2026–27. The chart below draws them against Yao Ming and Muresan, and the staircase it makes — 175, 224, 229, 231 — shows how far above ordinary humans even the current generation of giants stands: Wembanyama is 49 cm taller than the average man.',
+          'The next rung down is 221 cm (7\'3"): Aday Mara of the Oklahoma City Thunder and Rocco Zikarsky of the Minnesota Timberwolves, both rookies in 2026–27. Five active players are listed at 7\'3" or taller this season, which is a reminder that Shaq\'s 216 cm would not even make him the tallest player on several of today\'s rosters. There is a persistent rumour worth flagging rather than repeating: some outlets have claimed Jamarion Sharp, listed at 7\'5", signed with the Clippers in August 2026, which would make him the tallest active player. The NBA\'s own 2026–27 active list does not include him, and this article uses the league-listed figures — Fall at 229 cm, then the Wembanyama–Edey tie at 224 cm.',
+          'One number ties the eras together: the average NBA player in 2026–27 is about 201 cm (6\'7"), according to NBA.com roster data. Shaq, at 216 cm, was about 15 cm taller than the average player of his own era — and he would be about 15 cm taller than today\'s average player too. He was never the tallest man in the league. He was the biggest man in the league by a distance, and the average-player figure is the one that shows why: 15 cm over a league of professionals is a bigger gap than 41 cm over the general public, because the public includes everyone and the league includes only the tall.',
+        ],
+        image: {
+          src: '/assets/blog/shaq-vs-average-man-height/nba-giants.webp',
+          alt: 'Height comparison chart showing the Average Man at 175 cm, Victor Wembanyama at 224 cm, Yao Ming at 229 cm and Gheorghe Muresan at 231 cm',
+          caption: "Today's giants against the giants of the past: the average man at 175 cm, Victor Wembanyama at 224 cm, Yao Ming at 229 cm and Gheorghe Muresan at 231 cm. Wembanyama is 49 cm taller than the average man — and still 7 cm below Muresan.",
+        },
+        callout: {
+          title: 'The 2026–27 top five',
+          text: 'Tacko Fall 229 cm (76ers), then Victor Wembanyama and Zach Edey tied at 224 cm, then Aday Mara and Rocco Zikarsky at 221 cm. Five active players stand 7\'3" or taller — and Shaq, at 216 cm, would not be the tallest on several of today\'s rosters.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'why-shaq-was-unstoppable',
+        heading: 'Why Shaq Was Unstoppable: It Was Never Just the Height',
+        subheading: 'A 231 cm wingspan, a 287 cm standing reach and 147 kg of muscle — Shaq\'s measurements made him a problem no defence could solve.',
+        paragraphs: [
+          'If height alone decided basketball, Muresan and Bol would have been the greatest centres ever, and they were not. Shaq\'s dominance came from the combination: 216 cm of height, about 147 kg (325 lbs) of playing weight, a wingspan of roughly 231 cm (7\'7") — the same as Muresan\'s height — and a standing reach of about 287 cm (9\'5"). The rim sits at 305 cm (10 ft), so Shaq could reach to within about 18 cm of the rim flat-footed, without jumping. Add his vertical leap and the ball was in the basket before most defenders had left the floor.',
+          'The numbers explain the career. Across 19 seasons from 1992 to 2011, with six teams — Orlando, the Lakers, Miami, Phoenix, Cleveland and Boston — Shaq scored 28,596 points, grabbed 13,099 rebounds and blocked 2,732 shots. He won four championships: three in a row with the Lakers in 2000, 2001 and 2002, and one with the Miami Heat in 2006. He was the league MVP in 2000, the Finals MVP three times, a 15-time All-Star and a first-ballot Hall of Famer in 2016. No player taller than him has a career remotely close to that, and no player his size has ever combined that much height with that much weight and moved as well as he did.',
+          'The weight is the part people forget. At 147 kg, Shaq was one of the heaviest players ever to play in the NBA, and he used it: defenders could not move him off his spot, and once he caught the ball within a few feet of the basket, the only defence was to foul him. His famous weakness was free-throw shooting — a career 52.7% from the line — which is why teams invented the "Hack-a-Shaq" strategy of fouling him on purpose. It was a compliment disguised as a tactic: the only way to stop a 216 cm, 147 kg centre was to send him to the line and hope. Even his shoe size tells the story — US size 22, a size so far outside normal manufacturing that his shoes were custom-made throughout his career.',
+          'There is a final comparison that puts Shaq\'s era in perspective. In the 2026–27 season, Wembanyama weighs about 107 kg at 224 cm — 40 kg lighter than Shaq at 8 cm taller. Edey is closer, at about 138 kg, and Tacko Fall at 141 kg is the heaviest active player. Shaq\'s game was built on mass as much as height, and the modern league has moved toward lighter, more mobile giants. That is why his 216 cm still looks so imposing in the charts above: it is not the biggest number on the page, but it is attached to the biggest player the sport has ever seen.',
+        ],
+        callout: {
+          title: 'Reach, not just height',
+          text: 'Shaq\'s standing reach was about 287 cm — only 18 cm below the 305 cm rim. He could nearly touch the rim standing flat-footed, which is why so many of his 28,596 points came from within a few feet of the basket.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'where-you-stand',
+        heading: 'Where Do You Stand Next to Shaq?',
+        subheading: 'Most readers are between the average man and Shaq — and almost everyone is shorter than the giants above him.',
+        paragraphs: [
+          'The quick way to use these numbers is to find your own place in the chart. If you are 175 cm, you are the average man in the pictures above — 41 cm below Shaq, 49 cm below Wembanyama and 56 cm below Muresan. If you are 180 cm, taller than roughly three-quarters of US men, you are still 36 cm below Shaq and would need to look up at him in any photo. If you are 190 cm — 6\'3", tall by any ordinary standard — you are still 26 cm below Shaq, and Muresan would tower 41 cm over you. And if you are 200 cm, taller than 99% of men, Shaq is still 16 cm above you, and you would still duck through fewer doors than he does.',
+          'The visualiser at the top of this article is preloaded with the average man, Shaq, Yao Ming and Muresan. Add your own height and the comparison draws itself — and it will show you the same thing it shows everyone: the gap between you and Shaq is smaller than the gap between Shaq and Muresan, but it is still the difference between looking someone in the eye and looking at their chest. For the other end of the scale, our WNBA vs NBA height comparison draws the women\'s game to the same scale, and the basketball hoop article shows what the 305 cm rim looks like next to a human — Shaq\'s 287 cm reach puts him closer to that rim than anyone else in this article.',
+          'The honest summary is the one the numbers keep repeating. Shaquille O\'Neal is 216 cm tall — 41 cm above the average man, 6 cm above your doorway, 15 cm above the average NBA player, and 15 cm below the tallest players who ever played the game. He was not the tallest. He was the most dominant, and the difference between those two things is the whole story of his career. The giants above him were taller. Nobody was bigger.',
+        ],
+        callout: {
+          title: 'Try it yourself',
+          text: 'Add your height to the visualiser at the top of the page. If you are between 175 and 216 cm, you sit between the average man and Shaq — and the chart will show you exactly how much of that 41 cm gap you have closed.',
+          type: 'tip',
+        },
+      },
+    ],
+    faq: [
+      {
+        question: 'How tall is Shaquille O\'Neal?',
+        answer:
+          'Shaquille O\'Neal is 216 cm (7\'1") tall. The figure is consistent across Basketball-Reference, RealGM, FIBA and his Wikipedia profile. His barefoot draft measurement in 1992 was about 7\'0.7", so his listed height is the standard with-shoes figure from his playing era. He played at about 325 lbs (147 kg).',
+      },
+      {
+        question: 'How much taller is Shaq than the average man?',
+        answer:
+          'Shaq is 40.7 cm (about 16 inches) taller than the average US man, who measures 175.3 cm (5\'9") in the CDC\'s national health survey. Against the average US woman (161.3 cm), the gap is 54.7 cm — more than half a metre. Against gymnast Simone Biles (142 cm), he is 74 cm taller.',
+      },
+      {
+        question: 'Who is taller than Shaq in NBA history?',
+        answer:
+          'More than 30 players in NBA history were listed taller than Shaq. The tallest ever are Gheorghe Muresan and Manute Bol, both 231 cm (7\'7") — 15 cm above Shaq. Next are Yao Ming, Shawn Bradley and Tacko Fall at 229 cm (7\'6"), then Slavko Vranes, Sim Bhullar and Chuck Nevitt at 226 cm (7\'5"), then a group at 224 cm (7\'4") including Victor Wembanyama, Zach Edey, Mark Eaton and Ralph Sampson.',
+      },
+      {
+        question: 'Who is the tallest NBA player right now?',
+        answer:
+          'In the 2026–27 season, Tacko Fall of the Philadelphia 76ers is the tallest active player at 229 cm (7\'6"). Behind him, Victor Wembanyama (Spurs) and Zach Edey (Grizzlies) are tied at 224 cm (7\'4"), followed by Aday Mara and Rocco Zikarsky at 221 cm (7\'3"). Five active players are listed at 7\'3" or taller.',
+      },
+      {
+        question: 'Is Shaq taller than a standard door?',
+        answer:
+          'Yes. A standard door frame is about 210 cm (6\'10") from floor to the top of the opening, and Shaq is 216 cm — 6 cm taller. He has to duck through most standard doorways. Muresan and Bol, at 231 cm, clear a standard door frame by 21 cm and have to duck much further.',
+      },
+      {
+        question: 'How tall is Shaq compared to the average NBA player?',
+        answer:
+          'The average NBA player in the 2026–27 season is about 201 cm (6\'7"), according to NBA.com roster data — so Shaq, at 216 cm, is about 15 cm taller than the average player in the league. That gap is more impressive than it sounds: the league is already a filtered group of very tall people, so 15 cm over the average professional is a bigger advantage than 41 cm over the general public.',
+      },
+      {
+        question: 'What is Shaquille O\'Neal\'s wingspan and shoe size?',
+        answer:
+          'Shaq\'s wingspan is about 231 cm (7\'7") — the same as Gheorghe Muresan\'s height — and his standing reach is about 287 cm (9\'5"), only 18 cm below the 305 cm (10 ft) rim. His shoe size is US 22, far outside normal manufacturing, so his shoes were custom-made throughout his career.',
+      },
+    ],
+    sources: [
+      {
+        title: 'Shaquille O\'Neal — FIBA Hall of Fame',
+        url: 'https://about.fiba.basketball/en/fiba-hall-of-fame/hall-of-famers/shaquille-oneal',
+        description: 'FIBA Hall of Fame profile: Shaq listed at 216 cm (7\'1"), born 6 March 1972, Hall of Fame class of 2016.',
+      },
+      {
+        title: 'Shaquille O\'Neal — RealGM',
+        url: 'https://basketball.realgm.com/player/Shaquille-ONeal/Bio/755',
+        description: 'RealGM player profile: Shaq 7-1 (216 cm), 325 lbs, centre; career teams and draft details.',
+      },
+      {
+        title: 'List of tallest players in NBA history — Wikipedia',
+        url: 'https://en.wikipedia.org/wiki/List_of_tallest_players_in_NBA_history',
+        description: 'Muresan and Bol tied at 231 cm, 31 players at 7\'3" or taller, five active in 2026–27 (Fall, Wembanyama, Edey, Mara, Zikarsky); Bol–Bogues 71 cm gap.',
+      },
+      {
+        title: 'Who Is the Tallest NBA Player Ever? — Athlon Sports',
+        url: 'https://athlonsports.com/nba/tallest-player-nba-history-manute-bol-gheorghe-muresan',
+        description: 'Muresan and Bol tied at 7\'7" as the tallest ever; Yao Ming, Shawn Bradley and Tacko Fall at 7\'6"; Wembanyama 7\'4" with the Jamarion Sharp claim flagged as disputed.',
+      },
+      {
+        title: 'List Tallest NBA Players This Season — StatMuse',
+        url: 'https://www.statmuse.com/nba/ask/list-tallest-nba-players-this-season',
+        description: '2026–27 season table: Tacko Fall tallest at 7\'6", then Wembanyama and Edey tied at 7\'4".',
+      },
+      {
+        title: 'NBA Players Height and Weight: 2026–27 Averages and Chart — BodyMetricTools',
+        url: 'https://bodymetrictools.com/blog/nba-players-height-weight-and-bmi-comprehensive-analysis',
+        description: 'From NBA.com roster data (521 players, November 2026): average NBA player about 6\'7" (201 cm); tallest active Tacko Fall 229 cm, then Edey and Wembanyama 224 cm.',
+      },
+      {
+        title: 'Shaquille O\'Neal — Simple English Wikipedia',
+        url: 'https://simple.wikipedia.org/wiki/Shaquille_O%27Neal',
+        description: 'Listed height 216 cm (7 ft 1 in), weight 324 lb (147 kg); one of the heaviest players ever to play in the NBA.',
+      },
+      {
+        title: 'How Tall Is Shaq Really? — TheBallZone',
+        url: 'https://theballzone.com/how-tall-is-the-shaq/',
+        description: 'Shaq officially listed at 7\'1" (2.16 m) per NBA records and Basketball-Reference; career 7\'1" listing consistent throughout.',
+      },
+      {
+        title: 'Shaquille O\'Neal attributes — HeatingUp',
+        url: 'https://heatingup.net/shaquille-oneal-attributes/',
+        description: 'Wingspan about 7\'7" (231 cm), standing reach about 9\'5" (2.87 m), shoe size US 22, playing weight 325 lbs.',
+      },
+      {
+        title: 'Old photo of Simone Biles standing next to Shaquille O\'Neal goes viral — India Times',
+        url: 'https://www.indiatimes.com/news/sports/paris-olympics-2024-old-photo-of-simone-biles-standing-next-to-shaquille-oneal-goes-viral/articleshow/122616737.html',
+        description: 'The viral 2017 photo: Shaq 7\'1" (2.16 m) next to Biles at 4\'8" (142 cm) — a 74 cm gap.',
+      },
+    ],
+    relatedSlugs: ['wnba-vs-nba-height-comparison', 'average-nfl-player-height-by-position', 'basketball-hoop-height-vs-human', 'us-presidents-heights-ranked', 'how-rare-is-6ft5-height', 'what-does-6-feet-look-like'],
+  },
 ];
 

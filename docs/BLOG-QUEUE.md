@@ -30,7 +30,7 @@ HowHeight website itself wherever they help. No thin SEO filler.
 - [x] `average-height-teenage-boy-by-age` — Average Height of a Teenage Boy by Age (guides) — published 2026-10-12 (with 2 site-rendered screenshots)
 - [x] `what-is-considered-tall-for-a-woman` — What Is Considered Tall for a Woman? (guides) — published 2026-10-12
 - [x] `demon-slayer-character-heights` — Demon Slayer Character Heights (anime sequel) — published 2026-12-02 (with 3 site-rendered screenshots)
-- [ ] `shaq-vs-average-man-height` — Shaq vs Average Man: Tallest NBA Players Ever (sports)
+- [x] `shaq-vs-average-man-height` — Shaq vs Average Man: Tallest NBA Players Ever (sports) — published 2026-12-05 (with 3 site-rendered screenshots)
 - [ ] `standard-ceiling-height-vs-human` — Standard Ceiling Height vs Human (objects)
 - [ ] `couple-height-difference-guide` — Couple Height Difference: The Complete Guide (guides)
 
