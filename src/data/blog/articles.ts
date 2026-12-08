@@ -9012,5 +9012,254 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     ],
     relatedSlugs: ['wnba-vs-nba-height-comparison', 'average-nfl-player-height-by-position', 'basketball-hoop-height-vs-human', 'us-presidents-heights-ranked', 'how-rare-is-6ft5-height', 'what-does-6-feet-look-like'],
   },
+  {
+    slug: 'standard-ceiling-height-vs-human',
+    title: "Standard Ceiling Height vs Human: How Much Headroom Does an 8 ft Ceiling Really Give You, Visualised",
+    h1: "Your Ceiling Is Probably 8 Feet (244 cm) — Here's How Much Air That Leaves Above Your Head",
+    description:
+      "The standard ceiling height in a US home is 8 ft (244 cm), with 9 ft (274 cm) increasingly the new-build norm — but the building code allows just 7 ft (213 cm). Against an 8 ft ceiling, the average man has about 69 cm of headroom and a 6 ft 5 in man has 48 cm; the tallest man who ever lived would clear a 9 ft ceiling by just 2 cm. Plus England's 2.3 m rule and India's 2.75 m minimum, every figure verified and drawn to scale.",
+    category: 'objects',
+    author: SITE_AUTHOR,
+    publishedDate: '2026-12-08T09:00:00Z',
+    updatedDate: '2026-12-08T09:00:00Z',
+    readingTimeMinutes: 8,
+    quickAnswer: {
+      summary:
+        'The standard ceiling height in a US home is 8 ft (244 cm), measured from the finished floor to the finished ceiling. New homes increasingly use 9 ft (274 cm) on the main floor, and 10 ft (305 cm) or more counts as luxury. The building code allows less: the International Residential Code requires only 7 ft (213 cm) in habitable rooms and 6 ft 8 in (203 cm) in bathrooms. Against an 8 ft ceiling, the average US man (175 cm) has about 69 cm of air above his head, the average woman (161 cm) about 83 cm, and a 6 ft 5 in man (196 cm) about 48 cm. Even the tallest man who ever lived, Robert Wadlow at 272 cm, would clear a 9 ft ceiling — by just 2 cm — but not an 8 ft one.',
+      keyTakeaway:
+        '8 ft is the standard because it is the cheapest height to build — 4×8 ft sheets and precut studs — not because it is the most comfortable. The code minimum is a full foot lower, and the gap between the two is where tall people notice their height: a 6 ft 5 in person has 48 cm of headroom under a standard ceiling but only 17 cm under a code-minimum one. If you are buying or building, 9 ft is the upgrade that changes how a room feels; if you are renting an old flat with 7 ft ceilings, that is the number to measure before you sign.',
+      dataPoints: [
+        { label: 'Standard ceiling (US)', value: '8 ft (244 cm); 9 ft (274 cm) on new main floors' },
+        { label: 'Code minimum (IRC)', value: '7 ft (213 cm) habitable rooms; 6 ft 8 in (203 cm) bathrooms' },
+        { label: 'Headroom, average man (175 cm)', value: '69 cm under 8 ft; 99 cm under 9 ft' },
+        { label: 'Headroom, 6 ft 5 in man (196 cm)', value: '48 cm under 8 ft; 17 cm under a 7 ft code-minimum ceiling' },
+        { label: 'Tallest man ever (Wadlow, 272 cm)', value: 'Does not fit under 8 ft; clears 9 ft by 2 cm' },
+        { label: 'India (NBC 2016)', value: 'Habitable rooms minimum 2.75 m (about 9 ft); typical flat 9–10 ft clear' },
+      ],
+    },
+    featuredEntities: [
+      { category: 'human', id: 'female', customHeightCm: 161, label: 'Average Woman' },
+      { category: 'human', id: 'male', customHeightCm: 175, label: 'Average Man' },
+      { category: 'human', id: 'male', customHeightCm: 244, label: '8 ft Ceiling' },
+      { category: 'human', id: 'male', customHeightCm: 274, label: '9 ft Ceiling' },
+    ],
+    toolActionTitle: 'Compare your height against your ceiling',
+    toolActionDescription:
+      'The visualiser above is preloaded with the average woman (161 cm), the average man (175 cm), and the 8 ft (244 cm) and 9 ft (274 cm) ceilings. Add your own height and see exactly how much air sits above your head.',
+    comparisonTable: {
+      caption: 'Ceiling heights from the code minimum to luxury, and the headroom each leaves a 6 ft 5 in (196 cm) person — the height where ceilings start to matter.',
+      headers: ['Ceiling', 'Height', 'Where you find it', 'Headroom at 6\'5" (196 cm)'],
+      rows: [
+        ['Bathroom minimum (IRC)', '203 cm', '6\'8" — bathrooms, toilet rooms, laundry', '7 cm'],
+        ['Code minimum, habitable rooms (IRC R305.1)', '213 cm', '7 ft — bedrooms, living rooms, hallways', '17 cm'],
+        ['Standard ceiling', '244 cm', '8 ft — most US homes', '48 cm'],
+        ['New-build main floor', '274 cm', '9 ft — increasingly the new standard', '78 cm'],
+        ['Luxury / vaulted', '305 cm', '10 ft — custom and luxury homes; same height as a basketball rim', '109 cm'],
+        ['India NBC minimum (habitable rooms)', '275 cm', '2.75 m — National Building Code 2016', '79 cm'],
+      ],
+    },
+    contentSections: [
+      {
+        id: 'the-standard-answer',
+        heading: 'The Standard Ceiling Is 8 Feet — and 9 Feet Is Catching Up',
+        subheading: '244 cm is the number your walls were built to — because 4×8 ft sheets of drywall made it the cheapest height, not the most comfortable one.',
+        paragraphs: [
+          'If you stand in almost any American living room and look up, the ceiling is 8 feet above the floor — 244 cm, or 96 inches. That is the standard residential ceiling height in the United States, the figure written into countless building plans, and the height that eight decades of tract housing settled on. It is not a law, and it is not a measurement of comfort. It is a habit that became a standard because the materials arrived in that size: drywall is sold in 4×8 ft sheets, precut studs are made for an 8 ft wall, and building to 8 ft wastes the least material. The chart below draws that 244 cm against the people who live under it — the average woman at 161 cm, the average man at 175 cm, and the standard door at 210 cm — and the first thing it shows is how much empty air an ordinary room holds: 69 cm above the average man\'s head, 83 cm above the average woman\'s.',
+          'But 8 ft is no longer the whole story. On the main floor of new homes, 9 ft (274 cm) has become the common choice, and several recent guides describe it as the current standard for new construction on the first floor, with 8 ft kept for upper floors. The extra foot changes how a room feels out of proportion to its size: taller windows, more light, room for taller doors and a ceiling fan that does not hang at forehead height. Luxury and custom homes go further, to 10 ft (305 cm) and beyond, and vaulted or cathedral ceilings can run to 12–16 ft over a great room. The direction of travel is clear — each generation builds a little taller than the last — and 8 ft is now the floor of the standard rather than its ceiling, so to speak.',
+          'There is also history in the number. Nineteenth-century homes commonly had ceilings of 10–12 ft, built when high ceilings helped hot air rise and rooms stay cool. The ranch and tract houses of the 1950s and 1960s brought them down to 7 ft 6 in–8 ft, as cheaper heating, smaller lots and cost-conscious building took over, and most late-twentieth-century homes settled at 8 ft. The 9 ft main floor is, in a sense, the standard drifting back toward where it started — with the difference that this time it is marketed as a premium feature rather than a cooling strategy.',
+        ],
+        image: {
+          src: '/assets/blog/standard-ceiling-height-vs-human/ceiling-vs-everyday.webp',
+          alt: 'Height comparison chart showing the Average Woman at 161 cm, the Average Man at 175 cm, a Standard Door at 210 cm and an 8 ft Ceiling at 244 cm',
+          caption: 'The everyday stack: the average woman at 161 cm, the average man at 175 cm, a standard door at 210 cm — and the 8 ft ceiling at 244 cm towering over all three. The average man has 69 cm of air above his head.',
+        },
+        callout: {
+          title: 'A ceiling is not an object',
+          text: 'In our charts, ceilings are drawn as tall human figures because the tool compares heights, not rooms. Treat the blue columns as a ruler stood on your floor, not as something you can stand next to — they mark where your ceiling is, to scale.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'code-minimum',
+        heading: 'The Legal Minimum Is a Full Foot Lower Than the Standard',
+        subheading: 'The building code only requires 7 ft in a bedroom — and 6 ft 8 in in a bathroom. Your ceiling is probably legal long before it feels generous.',
+        paragraphs: [
+          'The standard and the minimum are different numbers, and the gap between them matters more than either one alone. Under the International Residential Code — the model code most US states build their house rules on — a habitable room, a hallway or a habitable basement needs a ceiling of at least 7 ft (213 cm). Bathrooms, toilet rooms and laundry rooms may drop to 6 ft 8 in (203 cm), and beams, girders and ducts in a basement may hang down to 6 ft 4 in (193 cm). The rules sit in section R305 of the 2021 IRC, renumbered R313 in the 2024 edition with the same heights, and they are measured from the finished floor to the lowest point of the finished ceiling — so a single duct can decide whether a room passes.',
+          'Two details in the code are worth knowing before you buy, build or finish a basement. First, under a sloped ceiling — an attic bedroom, a bonus room over a garage, a Cape Cod upper floor — the room\'s required floor area must have a ceiling at least 5 ft high, and at least half of that area must be 7 ft or taller; floor under 5 ft does not count toward the room\'s legal area at all. Second, the IRC is a model code: every state and city adopts it with its own changes, and some jurisdictions require 7 ft 6 in or even 8 ft for new construction. A ceiling that passes in one county can fail in the next, and existing homes are often judged under older rules when you renovate — so the table above is the national baseline, not a promise about your street.',
+          'The practical consequence is that a legal room can still feel low. A 7 ft ceiling leaves the average man 38 cm of headroom and a 6 ft 5 in man just 17 cm — about the width of a hand. Add a ceiling fan, a light fitting or a beam, and that 17 cm can disappear. That is why the first thing to measure in an older home or a basement flat is not the floor area but the ceiling: the number that decides whether the room feels generous or cramped is the one above your head, and the code will not protect you from a ceiling that is merely legal.',
+        ],
+        callout: {
+          title: '7 ft is the floor, not the target',
+          text: 'The IRC minimum of 7 ft (213 cm) is a safety and habitability baseline. Builders treat 8 ft as the standard and 9 ft as the upgrade — and buyers notice the difference the moment they walk in.',
+          type: 'tip',
+        },
+      },
+      {
+        id: 'headroom-math',
+        heading: 'How Much Air Do You Actually Get? The Headroom Maths',
+        subheading: 'An 8 ft ceiling leaves the average man 69 cm of air — and a 6 ft 5 in man 48 cm. The surprise is how close your fingertips already come to it.',
+        paragraphs: [
+          'Headroom is the ceiling height minus your height, and the arithmetic is kinder than most people expect. Under a standard 8 ft (244 cm) ceiling, the average US woman (161.3 cm in the CDC\'s national health survey) has about 83 cm of air above her head; the average man (175.3 cm) has about 69 cm; a 6 ft man (183 cm) has 61 cm; and a 6 ft 5 in man (196 cm) still has 48 cm — nearly half a metre. That is why almost nobody ever bumps their head on a standard ceiling while walking: even very tall people have room to spare, and the ceiling only becomes a problem when something hangs below it.',
+          'The more surprising number is your reach. Standing reach — the height of your fingertips with one arm stretched straight overhead, feet flat on the floor — runs to roughly 1.31–1.33 times your height, a rule of thumb used by reach calculators. For the average man at 175 cm, that is about 229–233 cm, leaving only 11–15 cm between his fingertips and an 8 ft ceiling. A man around 6 ft 2 in (188 cm) reaches roughly 246–250 cm, which means he can typically touch a standard ceiling flat-footed — and a 6 ft 5 in man reaches further still. Stand in your living room, stretch up, and the ceiling you thought was far away is suddenly a hand\'s breadth from your fingers. It is the same ceiling; you have just never measured it with your arm.',
+          'Under a 9 ft (274 cm) ceiling the numbers open up: the average man gains 99 cm of headroom, the 6 ft 5 in man 78 cm, and even a stretched-out reach falls 41–45 cm short of the plaster. That extra foot is the whole reason 9 ft feels so different — it moves the ceiling out of reach, literally, for everyone except the very tallest. Under a 10 ft (305 cm) ceiling, the same height as a basketball rim, a 6 ft 5 in man has 109 cm of air, and the room stops being measured against the body at all. The chart below draws the comparison for a tall man directly: 196 cm against 244 cm and 274 cm, and the 30 cm step between the two ceilings is the difference between a ceiling you can touch and one you cannot.',
+        ],
+        image: {
+          src: '/assets/blog/standard-ceiling-height-vs-human/headroom.webp',
+          alt: 'Height comparison chart showing a 6 ft 5 in Man at 196 cm, an 8 ft Ceiling at 244 cm and a 9 ft Ceiling at 274 cm',
+          caption: 'How much air a tall person gets: a 6 ft 5 in man at 196 cm has 48 cm of headroom under an 8 ft ceiling and 78 cm under a 9 ft one. That 30 cm step is the difference between a ceiling you can touch and one you cannot.',
+        },
+        callout: {
+          title: 'Can you touch your ceiling?',
+          text: 'An average man (175 cm) reaches to about 229–233 cm standing flat-footed — 11–15 cm short of an 8 ft ceiling. A man around 6 ft 2 in (188 cm) can typically touch it. Try it in your own living room.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'tall-people',
+        heading: 'What If You Are Tall? When Ceilings Start to Matter',
+        subheading: 'Shaq clears an 8 ft ceiling by 28 cm. The tallest man who ever lived did not clear it at all — but he would have cleared a 9 ft one by 2 cm.',
+        paragraphs: [
+          'For most people, ceiling height is an aesthetic choice. For tall people, it is a daily negotiation — and the numbers show exactly where the line falls. Shaquille O\'Neal, at 216 cm, clears a standard 8 ft ceiling by 28 cm: comfortable, but the margin is smaller than the gap between his head and a standard door frame, which he misses by 6 cm and has to duck through. Our Demon Slayer article\'s tallest character, Gyomei Himejima at 220 cm, clears the same ceiling by 24 cm. Both of them would walk under an 8 ft ceiling without thinking — and both would notice a 7 ft one immediately.',
+          'Robert Wadlow, the tallest man in recorded history at 272 cm, is the edge case that proves the rule. An 8 ft ceiling is 244 cm: Wadlow would have been 28 cm too tall for it, and would have had to stoop in every ordinary room of his life — which, at 8 ft 11.1 in, he did. But a 9 ft ceiling is 274 cm, and Wadlow at 272 cm would have cleared it by 2 cm: two centimetres of air above the tallest human head ever measured. It is a coincidence of arithmetic that makes the point better than any argument: the difference between the old standard and the new one is almost exactly the difference between the tallest man ever and a ceiling he could stand under.',
+          'The places where tall people actually feel it are the ones the standard does not cover. Basements and older homes often have ceilings of 7–8 ft, and a 6 ft 3 in (191 cm) person under a 7 ft ceiling has 22 cm — fine until a duct, a beam or a light fitting takes 15 of them. Stairwells, attic conversions and loft bedrooms are worse, because the ceiling slopes down to meet you. If you are over 6 ft 3 in and you are viewing a home, measure the lowest ceiling in the rooms you will actually use, not the highest: the number that matters is the beam in the basement and the slope over the bed, and a tape measure takes thirty seconds.',
+        ],
+        callout: {
+          title: 'The 2 cm coincidence',
+          text: 'Robert Wadlow, 272 cm, is 28 cm too tall for an 8 ft ceiling — but clears a 9 ft ceiling by exactly 2 cm. The step from the old standard to the new one is almost precisely the height of the tallest man who ever lived.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'around-the-world',
+        heading: 'Ceilings Around the World: England, India — and the 9 ft Minimum',
+        subheading: 'Britain asks for 2.3 m. India\'s code asks for 2.75 m — a full foot above the American standard. The ceiling you grew up under depends on where you grew up.',
+        paragraphs: [
+          'The 8 ft standard is American, not universal, and the comparison across countries is wider than most people expect. In England, the Nationally Described Space Standard — the government\'s planning standard for new homes — requires a minimum floor-to-ceiling height of 2.3 m over at least 75% of a new home\'s gross internal area. That is about 7 ft 6½ in: between the American code minimum and the American standard, and a planning rule rather than a building regulation, applied where the local authority has adopted it. London\'s plan raised the expectation further, to 2.5 m. In practice, most new English homes are built around 2.4 m (about 7 ft 10 in) — close to the American 8 ft, reached by a different route.',
+          'India goes the other way. The National Building Code of India (2016, Part 3) sets the minimum ceiling height for habitable rooms — living rooms and bedrooms — at 2.75 m, about 9 ft, measured from the finished floor to the lowest point of the ceiling; the figure drops to 2.4 m where the room is air-conditioned, and kitchens carry the same 2.75 m minimum. Bathrooms and WCs may be 2.1 m, store rooms 2.2 m, clear headroom under a beam 2.4 m, and staircase headroom 2.2 m. In practice, a typical Indian flat has 9–10 ft (2.74–3.05 m) of clear ceiling height, with floor-to-floor heights commonly around 10 ft, of which the slab and finishes take about 200 mm. The chart below draws it: the average man against the 9 ft and 10 ft ceilings that define the Indian norm — and the Indian minimum sits a full foot above the American standard.',
+          'One caution belongs with the India figures, and it matters. The National Building Code is a national model code: state and city bye-laws adopt it with variations, and it is the local bye-law, not the NBC, that the sanctioning authority actually checks. Present the 2.75 m as the national minimum plus typical practice, not as a universal rule — a flat in Mumbai and a house in Jaipur can lawfully differ. The same caution applies everywhere else in this article: the IRC is a model code, the English standard is a planning standard, and the number on your own ceiling is the only one that counts. Measure it.',
+        ],
+        image: {
+          src: '/assets/blog/standard-ceiling-height-vs-human/india-ceilings.webp',
+          alt: 'Height comparison chart showing the Average Man at 175 cm, a 9 ft Ceiling at 274 cm and a 10 ft Ceiling at 305 cm',
+          caption: 'The Indian norm, drawn to scale: the average man at 175 cm against a 9 ft ceiling (274 cm) and a 10 ft ceiling (305 cm). India\'s NBC minimum of 2.75 m sits a full foot above the US standard of 8 ft.',
+        },
+        callout: {
+          title: 'India builds a foot taller',
+          text: 'India\'s NBC minimum for habitable rooms is 2.75 m (about 9 ft) — a full foot above the US standard of 8 ft. A typical Indian flat has 9–10 ft of clear ceiling height; the US is only now catching up with 9 ft new builds.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'where-you-stand',
+        heading: 'Where Do You Stand? Measure Your Own Ceiling',
+        subheading: 'Thirty seconds with a tape measure tells you more than any article can — and the visualiser at the top will draw your ceiling against your height.',
+        paragraphs: [
+          'The quick way to use this article is to measure your own ceiling. Stand a tape measure on the floor and run it to the ceiling — or mark the wall at the top of a door frame and measure from the floor to the mark, then add the gap between the frame and the ceiling. Most readers will find 8 ft (244 cm) or 9 ft (274 cm); older homes and basements often read 7 ft (213 cm) or a little less, and flats in India commonly read 9–10 ft. Whatever it says, subtract your height: that is your headroom, and it is the number this whole article is about.',
+          'Then put the number in context. If you are 175 cm under an 8 ft ceiling, you have 69 cm — more than two feet of air, and a ceiling you can nearly touch with a stretched arm. If you are 196 cm, you have 48 cm under the same ceiling and 17 cm under a code-minimum 7 ft one, and you will feel the difference in every basement you enter. If you are 183 cm, a 9 ft ceiling gives you 91 cm, and a 10 ft ceiling gives you 122 cm — at which point the ceiling stops being something you measure against your body and becomes simply part of the room. The visualiser at the top of this article is preloaded with the average woman, the average man, and the 8 ft and 9 ft ceilings: add your own height and it will draw your place in the room.',
+          'The honest summary is the one the numbers keep repeating. The standard ceiling is 8 ft because it was the cheapest height to build, not the most comfortable; the law allows a foot less; new homes are already moving to 9 ft; and India has required 9 ft all along. Your ceiling is probably 244 cm above your floor — and now you know exactly how much of that is air, how much is habit, and how much is yours.',
+        ],
+        callout: {
+          title: 'Try it yourself',
+          text: 'Measure your ceiling, subtract your height, and add both numbers to the visualiser at the top of the page. If your headroom is under 30 cm, you will feel it — and you now know whether the fix is a taller ceiling or a different room.',
+          type: 'tip',
+        },
+      },
+    ],
+    faq: [
+      {
+        question: 'What is the standard ceiling height in a house?',
+        answer:
+          '8 ft (244 cm) is the standard residential ceiling height in the US — the figure most existing homes were built to. New homes increasingly use 9 ft (274 cm) on the main floor, with 8 ft kept for upper floors, and 10 ft (305 cm) or more counts as luxury. The 8 ft figure comes from the building materials: drywall is sold in 4×8 ft sheets and precut studs are made for an 8 ft wall, so it wastes the least material.',
+      },
+      {
+        question: 'What is the minimum ceiling height allowed by building code?',
+        answer:
+          'Under the International Residential Code, habitable rooms, hallways and habitable basements need at least 7 ft (213 cm); bathrooms, toilet rooms and laundry rooms may be 6 ft 8 in (203 cm); and beams, girders and ducts in a basement may hang down to 6 ft 4 in (193 cm). The rules are in section R305 of the 2021 IRC (renumbered R313 in the 2024 edition, with the same heights). States and cities adopt the code with their own changes, so check your local rules.',
+      },
+      {
+        question: 'How much headroom does an 8 ft ceiling give a tall person?',
+        answer:
+          'An 8 ft (244 cm) ceiling leaves a 6 ft 5 in (196 cm) person 48 cm of headroom — nearly half a metre. A 6 ft (183 cm) person gets 61 cm, the average man (175 cm) gets about 69 cm, and the average woman (161 cm) about 83 cm. Under a code-minimum 7 ft ceiling, the same 6 ft 5 in person has only 17 cm.',
+      },
+      {
+        question: 'Is a 9 ft ceiling better than an 8 ft ceiling?',
+        answer:
+          'For most people, yes — the extra foot moves the ceiling out of reach (an average man\'s stretched fingertips fall 41–45 cm short of 9 ft, but only 11–15 cm short of 8 ft), allows taller windows and doors, and makes a room feel noticeably larger and brighter. It is also marketed as a premium feature, which helps resale. The trade-offs are cost: taller walls need more material, and a taller room costs more to heat and cool.',
+      },
+      {
+        question: 'What is the standard ceiling height in India?',
+        answer:
+          'India\'s National Building Code (2016) sets the minimum for habitable rooms at 2.75 m — about 9 ft — or 2.4 m where the room is air-conditioned; kitchens carry the same 2.75 m minimum, bathrooms and WCs 2.1 m. In practice, a typical Indian flat has 9–10 ft (2.74–3.05 m) of clear ceiling height. The NBC is a model code, so state and city bye-laws adopt it with variations.',
+      },
+      {
+        question: 'Can the tallest man ever fit under a standard ceiling?',
+        answer:
+          'No — not under an 8 ft one. Robert Wadlow, the tallest man in recorded history at 272 cm (8 ft 11.1 in), is 28 cm too tall for a standard 8 ft (244 cm) ceiling. But he would clear a 9 ft (274 cm) ceiling by exactly 2 cm. Shaquille O\'Neal, at 216 cm, clears an 8 ft ceiling by 28 cm.',
+      },
+    ],
+    sources: [
+      {
+        title: 'Standard Ceiling Height: 8 ft, 9 ft & 10 ft — Simple House Planner',
+        url: 'https://simplehouseplanner.com/guides/ceiling-height/',
+        description: 'New US houses often use 9 ft ceilings on the main floor; 8 ft was the norm. IRC minimums: 7 ft habitable, 6 ft 8 in bathrooms, 6 ft 4 in under basement beams; R305 in the 2021 IRC, R313 in 2024.',
+      },
+      {
+        title: 'Standard Ceiling Height vs Code Minimum for Houses — Floorgen',
+        url: 'https://floorgen.app/blog/ceiling-height-requirements',
+        description: '8 ft standard, 9 ft now common on new main floors; IRC R305.1 minimums; sloped-ceiling rule of 5 ft minimum with 50% of the area at 7 ft or more.',
+      },
+      {
+        title: 'Standard Ceiling Height in US Homes — CompareHeight',
+        url: 'https://compareheight.net/standard-ceiling-height/',
+        description: '8 ft (96 in / 243.8 cm) standard; code minimum 7 ft for habitable rooms, 6 ft 8 in for bathrooms and laundry; 2024 IRC keeps the same limits.',
+      },
+      {
+        title: 'Standard ceiling height: 8 ft, and the minimum — TapePal',
+        url: 'https://tapepal.app/guides/standard-ceiling-height',
+        description: '8 ft is the standard because 4×8 ft drywall sheets and precut studs waste the least material; 9 ft is common in newer homes.',
+      },
+      {
+        title: 'Standard Ceiling Heights for US Homes — MetersToFeet',
+        url: 'https://meterstofeet.com/guides/standard-ceiling-heights-us-homes/',
+        description: 'Current new-construction standard is 9 ft on the first floor and 8 ft on upper floors; IRC minimum 7 ft for habitable rooms.',
+      },
+      {
+        title: 'Technical housing standards – nationally described space standard — GOV.UK',
+        url: 'https://www.gov.uk/government/publications/technical-housing-standards-nationally-described-space-standard/technical-housing-standards-nationally-described-space-standard',
+        description: 'England: minimum floor-to-ceiling height 2.3 m for at least 75% of the gross internal area (new dwellings).',
+      },
+      {
+        title: 'Ceiling Height Standards in India (NBC) — Aaditya Interior',
+        url: 'https://www.aadityainterior.com/blog/ceiling-height-standards-in-india-nbc',
+        description: 'NBC 2016: habitable rooms 2.75 m, 2.4 m if air-conditioned; bathroom/WC 2.1 m; typical Indian flat 9–10 ft clear.',
+      },
+      {
+        title: 'Standard Ceiling Height — CivilSite',
+        url: 'https://civilsite.in/standard-ceiling-height/',
+        description: 'Indian ceiling-height standards: NBC minimums and typical practice, floor-to-floor heights around 10 ft.',
+      },
+      {
+        title: 'Standard Ceiling Height — ai-design-home',
+        url: 'https://ai-design-home.com/standard-ceiling-height',
+        description: 'Era context: 19th-century homes 10–12 ft; 1950s–60s ranch houses 7 ft 6 in–8 ft; late-20th-century 8 ft; new main floors 9 ft.',
+      },
+      {
+        title: 'Standing Reach Calculator — Jump2Dunk',
+        url: 'https://jump2dunk.com/standing-reach-calculator/',
+        description: 'Standing reach estimated at height × 1.31: a 6 ft person reaches about 7 ft 10 in flat-footed.',
+      },
+      {
+        title: 'Standing Reach: How to Measure It — Dunk Calculator',
+        url: 'https://www.dunk-calculator.net/blog/standing-reach-from-height-and-wingspan',
+        description: 'Standing reach estimated at height × 1.33, a population-average rule of thumb adjusted by wingspan.',
+      },
+      {
+        title: 'Idaho Residential Code R305.1 — ICC',
+        url: 'https://codes.iccsafe.org/content/IDRC2020P1/chapter-3-building-planning',
+        description: 'IRC ceiling-height section: 7 ft for habitable rooms, 6 ft 8 in for bathrooms, as adopted in the Idaho Residential Code.',
+      },
+    ],
+    relatedSlugs: ['basketball-hoop-height-vs-human', 'human-vs-door-height-comparison', 'how-to-measure-your-height-accurately', 'what-does-6-feet-look-like', 'tallest-man-world-robert-wadlow', 'how-rare-is-6ft5-height'],
+  },
 ];
 
