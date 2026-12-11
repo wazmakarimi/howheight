@@ -32,7 +32,7 @@ HowHeight website itself wherever they help. No thin SEO filler.
 - [x] `demon-slayer-character-heights` — Demon Slayer Character Heights (anime sequel) — published 2026-12-02 (with 3 site-rendered screenshots)
 - [x] `shaq-vs-average-man-height` — Shaq vs Average Man: Tallest NBA Players Ever (sports) — published 2026-12-05 (with 3 site-rendered screenshots)
 - [x] `standard-ceiling-height-vs-human` — Standard Ceiling Height vs Human (objects) — published 2026-12-08 (with 3 site-rendered screenshots)
-- [ ] `couple-height-difference-guide` — Couple Height Difference: The Complete Guide (guides)
+- [x] `couple-height-difference-guide` — Couple Height Difference: The Complete Guide (guides) — published 2026-12-11 (with 3 site-rendered screenshots)
 
 ## Already published (do not repeat)
 

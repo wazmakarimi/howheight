@@ -9261,5 +9261,242 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     ],
     relatedSlugs: ['basketball-hoop-height-vs-human', 'human-vs-door-height-comparison', 'how-to-measure-your-height-accurately', 'what-does-6-feet-look-like', 'tallest-man-world-robert-wadlow', 'how-rare-is-6ft5-height'],
   },
+  {
+    slug: 'couple-height-difference-guide',
+    title: "Couple Height Difference: The Complete Guide — What Research Says the Ideal Gap Is, Visualised",
+    h1: "The Ideal Couple Height Difference Is 14–19 cm — Here's What the Research Actually Says",
+    description:
+      "There is no single ideal couple height difference, but the research keeps landing in the same place: real couples average about 14 cm apart, matches peak at 19 cm, and people rate a 1.09:1 ratio — the man about 9% taller — as the best-looking. Zendaya and Tom Holland sit just 5 cm apart; Nicole Kidman is 2 cm taller than Keith Urban. Every figure verified and drawn to scale.",
+    category: 'guides',
+    author: SITE_AUTHOR,
+    publishedDate: '2026-12-11T09:00:00Z',
+    updatedDate: '2026-12-11T09:00:00Z',
+    readingTimeMinutes: 9,
+    quickAnswer: {
+      summary:
+        'There is no single ideal height difference for a couple, but three different kinds of research keep pointing at the same band. Real couples average about 14 cm apart — the average US man is 175.3 cm and the average woman 161.3 cm (CDC), and a study of 12,502 UK couples found a mean gap of 14.11 cm. In speed dating, matches were most likely at a 19 cm gap, between women\'s preference for a partner 25 cm taller and men\'s preference for a woman 7 cm shorter. And when people are shown pictures of couples and asked which looks best, the winner is a 1.09:1 ratio — the man about 9% taller, roughly a 15 cm gap at average heights. Zendaya (178 cm) and Tom Holland (173 cm) sit just 5 cm apart, and Nicole Kidman (180 cm) is 2 cm taller than Keith Urban (178 cm): proof that the whole range works.',
+      keyTakeaway:
+        'The number to remember is a band, not a point: 14–19 cm is where reality, matching and aesthetics all overlap. Below 5 cm you are nearly level; above 25 cm you are in the range real couples choose less often than chance would predict — the "male-not-too-tall" norm. But the same studies are blunt about their own limits: stated preferences translate into real pairings only modestly, and height barely registers among the things that predict whether a relationship lasts. Measure your gap, enjoy the picture, and do not let a study centre decide anything about your relationship.',
+      dataPoints: [
+        { label: 'Real-world average gap (US)', value: 'About 14 cm — CDC: man 175.3 cm, woman 161.3 cm' },
+        { label: 'Where matches peak (speed dating)', value: '19 cm — between her 25 cm preference and his 7 cm one' },
+        { label: 'Best-looking ratio (Pawlowski)', value: '1.09:1 — the man about 9% taller; ~15 cm at average heights' },
+        { label: 'Most satisfying gap (Stulp)', value: '21 cm taller for women; 8 cm taller for men' },
+        { label: 'Woman taller than the man', value: '7.5% of UK couples; only 4% of women say they would accept it' },
+        { label: 'Smallest famous gap in this guide', value: '5 cm — Zendaya (178 cm) & Tom Holland (173 cm)' },
+      ],
+    },
+    featuredEntities: [
+      { category: 'human', id: 'female', customHeightCm: 161, label: 'Average Woman' },
+      { category: 'human', id: 'male', customHeightCm: 175, label: 'Average Man' },
+      { category: 'human', id: 'male', customHeightCm: 180, label: 'Man — 19 cm Gap' },
+      { category: 'human', id: 'male', customHeightCm: 186, label: 'Man — 25 cm Gap' },
+    ],
+    toolActionTitle: 'Compare your height difference as a couple',
+    toolActionDescription:
+      'The visualiser above is preloaded with the average woman (161 cm), the average man (175 cm), and the 19 cm and 25 cm gaps the research keeps pointing to. Add your own heights and see exactly where you two land.',
+    comparisonTable: {
+      caption: 'Height gaps in bands — what each one usually feels like day to day, and who lives there.',
+      headers: ['Height gap', 'In inches', 'What it usually feels like', 'Who lives there'],
+      rows: [
+        ['Under 5 cm', 'Under 2 in', 'Nearly level — easy eye contact, no adjustments needed', 'Same-height couples and near-equal pairs'],
+        ['5–15 cm', '2–6 in', 'The comfort zone — a visible difference, nothing to manage', 'Zendaya & Tom Holland (5 cm); the average couple (14 cm)'],
+        ['15–25 cm', '6–10 in', 'Clearly different — chin-on-head kisses, heels close the gap', 'Where matches peak (19 cm); women’s stated preference (21–25 cm)'],
+        ['Over 25 cm', 'Over 10 in', 'Dramatic to look at, routine to live with — photos and dancing need small adjustments', 'Fewer couples than chance would predict; the male-not-too-tall norm'],
+      ],
+    },
+    contentSections: [
+      {
+        id: 'the-short-answer',
+        heading: 'There Is No Single Ideal Gap — but Research Keeps Landing on 14–19 cm',
+        subheading: 'Reality says 14 cm, matching says 19 cm, and aesthetics says about 15 cm. Three different studies, one narrow band.',
+        paragraphs: [
+          'Ask "what is the ideal height difference for a couple?" and you will get a dozen confident answers — and almost all of them are guessing. The honest answer is that there is no single ideal, because the question is really three questions wearing one coat: what do real couples look like, what do people choose when they are dating, and what do people rate as best-looking in a photograph? Each has been studied properly, and each gives a different number. The useful surprise is how close the three numbers sit together: real couples average about 14 cm apart, speed-dating matches peak at a 19 cm gap, and the ratio people rate as best-looking works out to roughly 15 cm at average heights. The band 14–19 cm is where reality, choice and taste all overlap, and that is the number this guide is built around.',
+          'The chart below draws that band against the average woman, so you can see it rather than imagine it. The average woman at 161 cm stands next to the average man at 175 cm — the 14 cm real-world gap — then a man at 180 cm (a 19 cm gap, where matches peak) and a man at 186 cm (a 25 cm gap, what women in the speed-dating study most often chose). Look at how small the steps are: the difference between the average gap and the "ideal" gap is 5 cm, about the width of two fingers. The difference between the match peak and her stated preference is 6 cm. Couples argue about these numbers as if they were cliffs; drawn to scale, they are gentle slopes.',
+          'One warning before the numbers begin. Every study in this article measures stated preferences or observed pairings in mostly Western samples — speed daters, students, UK parents, Australian women. Preferences are real, and they are also weak predictors of who ends up together and weaker still of who is happy. Keep that caveat beside every figure that follows, and this guide stays honest: it tells you what the research found, what it did not find, and where you two actually stand.',
+        ],
+        image: {
+          src: '/assets/blog/couple-height-difference-guide/research-ladder.webp',
+          alt: 'Height comparison chart showing the Average Woman at 161 cm, the Average Man at 175 cm (a 14 cm gap), a Man at 180 cm (a 19 cm gap) and a Man at 186 cm (a 25 cm gap)',
+          caption: 'The research ladder: the average woman at 161 cm next to the average man at 175 cm (the 14 cm real-world gap), a man at 180 cm (the 19 cm match peak) and a man at 186 cm (the 25 cm stated preference). The steps between them are smaller than the arguments about them.',
+        },
+        callout: {
+          title: 'Three numbers, one band',
+          text: 'Real couples average ~14 cm apart. Speed-dating matches peak at 19 cm. The best-looking ratio is ~15 cm. The overlap — 14–19 cm — is the closest thing to an "ideal" the research offers.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'what-the-speed-dating-study-found',
+        heading: 'What the Speed-Dating Study Found: 25 cm, 7 cm — and a 19 cm Compromise',
+        subheading: '5,782 speed-daters made 128,104 choices. Men and women wanted different gaps, so the matches landed in between — a compromise neither sex asked for.',
+        paragraphs: [
+          'The most cited study on this question is Stulp and colleagues\' 2013 speed-dating experiment, published in Animal Behaviour under the pointed title "The height of choosiness". The researchers followed 5,782 speed-daters across 174 events, who between them made 128,104 yes-or-no choices about the people they had just met. Before each event, participants stated their height and their preferred height range; afterwards, the researchers could see not just what people said they wanted but what they actually chose — and whether the other person chose them back, which is what makes a match.',
+          'The headline finding is a clean asymmetry. Women were most likely to choose a speed-dater 25 cm taller than themselves — about 10 inches. Men were most likely to choose women only 7 cm shorter than themselves — under 3 inches. Those two preferences do not land in the same place, and they cannot both be satisfied in one couple, so the matches — the pairs where both people said yes — were most likely at an intermediate gap of 19 cm, about 7.5 inches. That 19 cm is the study\'s most quoted number, and it is worth understanding what it is: not anyone\'s preference, but the settlement two incompatible preferences reach when they have to share one relationship.',
+          'A second study by the same group, published the same year in Personality and Individual Differences, asked a different question: not what people choose, but what they are satisfied with. In a student sample of 650, women were most satisfied when their partner was 21 cm taller than them, and men were most satisfied when they were 8 cm taller than their partner. Women were also more selective and more consistent than men about partner height — they cared more, and they agreed with each other more about what they wanted. The two studies agree on the shape of the story: women want a larger gap than men do, both sexes compromise, and the compromise sits around 19–21 cm — noticeably above the 14 cm gap real couples actually have.',
+        ],
+        callout: {
+          title: '19 cm is a settlement, not a preference',
+          text: 'Nobody in the speed-dating study asked for a 19 cm gap. Women asked for 25 cm, men for 7 cm, and 19 cm is where the two wishes met. Treat it as the centre of a negotiation, not a target to aim at.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'what-real-couples-look-like',
+        heading: 'What Real Couples Actually Look Like: 14 cm, and the Man Taller 92.5% of the Time',
+        subheading: 'The average gap is smaller than the preferred gap — and the very largest gaps show up less often than chance would predict.',
+        paragraphs: [
+          'Preferences are one thing; pairings are another. The average US man measures 175.3 cm and the average woman 161.3 cm, according to the CDC\'s National Health and Nutrition Examination Survey — measured heights, not self-reports — which puts the typical gap at about 14 cm (5.5 in). The newer NHANES cycle (August 2021 to August 2023) gives almost identical figures, 175.0 cm and 161.3 cm: the gap has not moved. So the couple you pass on the street is, on average, 14 cm apart — five centimetres closer together than the speed-dating match peak, and eleven centimetres closer than women\'s stated preference.',
+          'A second study by Stulp and colleagues, published in PLoS ONE in 2013, checked those preferences against real life properly. Using the UK Millennium Cohort Study — 12,502 opposite-sex parent pairs — they compared the height gaps of real couples with the gaps you would expect if people paired at random. The mean gap in real couples was 14.11 cm, almost exactly the population average, and the man was taller in 92.5% of couples, against 89.8% expected by chance. Height does shape who ends up with whom — couples sort by height more than random pairing would — but the effect is modest, and the authors say so plainly: preferences translate into actual pairings "only modestly".',
+          'The same study found something new, and it is the finding that gives this guide its upper boundary. Alongside the familiar male-taller norm, the researchers documented a male-not-too-tall norm: couples where the man was shorter than the woman, or more than 25 cm taller than her, occurred less often than chance would predict. Gaps of 25 cm or more made up 13.9% of real couples, against 15.7% expected at random. A very large gap is not forbidden — it is simply rarer than the numbers alone would suggest, as if couples, and the people choosing them, quietly edit out the extremes. That 25 cm line is where the "ideal" band ends and the unusual begins.',
+        ],
+        callout: {
+          title: 'The 25 cm line',
+          text: 'In 12,502 UK couples, gaps of 25 cm or more appeared in 13.9% of pairs — less than the 15.7% chance would predict. Above 25 cm you are not wrong, just uncommon.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'how-strong-is-the-norm',
+        heading: 'How Strong Is the Male-Taller Norm? Stronger Than You Think — and Weaker Than It Looks',
+        subheading: 'Only 4% of women say they would accept a taller partner. But a newer cross-cultural study suggests both sexes really just want someone a little past average.',
+        paragraphs: [
+          'The preference for the man to be taller is one of the most consistent findings in this whole literature, and the numbers are stark. In Salska and colleagues\' 2008 study of 2,000 personal ads and 382 undergraduates, only 23% of heterosexual men and 4% of heterosexual women said they would accept a dating relationship in which the woman was taller. The norm was enforced more strongly by women than by men: women were far less willing to date a shorter man than men were willing to date a taller woman. A 2021 study of 172 Australian women by Perkins, Hayes and Talbot found the same shape — 84% preferred a romantic partner taller than themselves, and 57% said they would not date someone shorter than them.',
+          'But stated preferences are stricter than behaviour, and a newer cross-cultural study offers a gentler reading. Researchers surveyed more than 500 people in Canada, Cuba, Norway and the United States and found that, on average, men preferred women 2.5 cm shorter than the average woman in their country, while women wanted men 2.3 cm taller than the average man. Read that again: both sexes are not reaching for the tallest partner available — they are aiming just past the average. The dramatic 21–25 cm peaks from the speed-dating studies may say more about how people answer when asked for an ideal than about what they actually want in a partner standing in front of them.',
+          'The chart below makes the flipped norm visible. A shorter man at 170 cm stands next to a taller woman at 176 cm — a 6 cm gap in the "wrong" direction — beside the average man (175 cm) and average woman (161 cm). The taller woman is only 1 cm taller than the average man, and the shorter man is only 5 cm shorter than him. Drawn to scale, the "unusual" couple looks entirely ordinary, which is the point: the norm is strong in surveys and soft in real life, where 7.5% of couples already have the woman taller or the pair level, and nobody walking past them notices.',
+        ],
+        image: {
+          src: '/assets/blog/couple-height-difference-guide/flipped-norm.webp',
+          alt: 'Height comparison chart showing a Shorter Man at 170 cm, a Taller Woman at 176 cm, the Average Man at 175 cm and the Average Woman at 161 cm',
+          caption: 'The flipped norm, drawn to scale: a shorter man at 170 cm beside a taller woman at 176 cm — a 6 cm gap in the "wrong" direction — next to the average man (175 cm) and average woman (161 cm). The unusual couple looks entirely ordinary.',
+        },
+        callout: {
+          title: 'Just past average',
+          text: 'In a four-country study, men wanted a partner 2.5 cm shorter than the average woman and women wanted a partner 2.3 cm taller than the average man. Both sexes aim just past average — not at the extremes.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'famous-couples',
+        heading: 'Famous Couples: Zendaya & Tom Holland at 5 cm, Kidman & Urban Flipped',
+        subheading: 'Two famous couples, both ends of the norm — one nearly level, one with the wife taller — and both entirely unbothered by it.',
+        paragraphs: [
+          'If the research feels abstract, two famous couples make it concrete — and both sit at the edges of the band. Zendaya is 178 cm (5 ft 10 in, a figure she has given herself) and Tom Holland is 173 cm (5 ft 8 in), a gap of just 5 cm. They are one of the most photographed couples alive, and the 5 cm between them is visible in every red-carpet photo — and irrelevant in every interview. Zendaya has publicly called height stereotypes "ridiculous", and the couple\'s comfort with the gap is part of why they are cited in almost every article on the subject. Add heels, and the picture changes: a 5 cm heel puts Zendaya at 183 cm, a 10 cm gap, which is why red-carpet photos of the pair can look very different from one event to the next. Footwear is part of the gap, not separate from it.',
+          'Nicole Kidman and Keith Urban flip the norm outright. Kidman is 180 cm (5 ft 11 in) and Urban is 178 cm (5 ft 10 in): the wife is 2 cm taller than the husband, before heels, and further ahead in them. They have been married since 2006, and the 2 cm has never been a story — which is itself the story. The flipped norm is only remarkable in surveys; in a long marriage it is a rounding error. The chart below draws both couples together: Holland at 173, Zendaya at 178, Urban at 178, Kidman at 180. Four people, seven centimetres from shortest to tallest, two couples, two different answers to the same question.',
+          'One caution belongs with every celebrity height in this guide, and with every celebrity height anywhere: these are reported figures, not measurements. Zendaya\'s 178 cm is a figure she has stated herself; Holland\'s 173 cm is a reported figure; Kidman\'s and Urban\'s are the standard listed heights. None of them was measured with a stadiometer, and a centimetre or two of uncertainty rides along with all four. That is also why this article uses 178 cm for Zendaya, consistent with our earlier Zendaya vs Tom Holland article — an older estimate of 174 cm still circulates, but it is a photo-based guess, and mixing it with Holland\'s reported 173 cm would compare unlike with unlike.',
+        ],
+        image: {
+          src: '/assets/blog/couple-height-difference-guide/celebrity-couples.webp',
+          alt: 'Height comparison chart showing Tom Holland at 173 cm, Zendaya at 178 cm, Keith Urban at 178 cm and Nicole Kidman at 180 cm',
+          caption: 'Two famous couples, both ends of the norm: Tom Holland (173 cm) and Zendaya (178 cm) — a 5 cm gap — beside Keith Urban (178 cm) and Nicole Kidman (180 cm), where the wife is the taller one. Four people, seven centimetres from shortest to tallest.',
+        },
+        callout: {
+          title: 'Heels are part of the gap',
+          text: 'Zendaya at 178 cm plus a 5 cm heel is 183 cm against Holland\'s 173 cm — a 10 cm gap instead of 5 cm. When you compare a couple, compare them barefoot first, then add the shoes.',
+          type: 'tip',
+        },
+      },
+      {
+        id: 'living-with-your-gap',
+        heading: 'Living With Your Gap: Kissing, Photos, Heels and Dancing',
+        subheading: 'The gap matters most in four everyday moments — and each one has a simple fix that has nothing to do with changing your height.',
+        paragraphs: [
+          'Whatever your gap, it shows up in the same four places, and the fixes are practical rather than philosophical. Kissing is the first: gaps under about 10 cm need no thought at all; between 10 and 25 cm the taller partner tilts their chin down and the shorter one tilts up, which is why the "chin on head" pose is a cliché of couple photos; above 25 cm the shorter partner goes on tiptoe, or the taller one bends, or you kiss sitting down — and couples with very large gaps do all three without thinking about it. None of this is a problem to solve; it is choreography you learn in a week.',
+          'Photos are the second, and the standard photographer advice is simple: put the taller partner half a step behind the shorter one, so perspective does the levelling for you, or seat one of you. A 20 cm gap shrinks to nothing when one partner sits on a wall and the other stands beside them. Heels are the third, and they are the only part of the gap you can change at will: a 5 cm heel moves a 14 cm gap to 9 cm, or a 5 cm gap to zero, which is why the same couple can look level at dinner and mismatched at a wedding. If you are the shorter partner and the photos matter, the shoes are the lever.',
+          'Dancing is the fourth, and it is the one place a large gap genuinely asks for technique: the taller partner\'s hand sits lower on the shorter partner\'s back, the frame opens a little, and slow songs are easier than fast ones. Beyond that, the honest summary is the one the research keeps repeating. The gap that "should" exist is a band 14–19 cm wide; your gap is wherever it is; the studies that define the band also say preferences translate into real pairings only modestly, and that height barely predicts relationship satisfaction. Measure your gap barefoot, add it to the visualiser at the top of this page, and see where you land — then get on with the relationship, which was never about the centimetres.',
+        ],
+        callout: {
+          title: 'Try it yourself',
+          text: 'Stand barefoot, back to back, and measure the gap with a tape measure — then add both heights to the visualiser above. If your gap is under 5 cm, you are nearly level; 14–19 cm puts you in the research band; over 25 cm puts you in the uncommon-but-ordinary tail.',
+          type: 'tip',
+        },
+      },
+    ],
+    faq: [
+      {
+        question: 'What is the ideal height difference for a couple?',
+        answer:
+          'There is no single ideal, but the research converges on a band of 14–19 cm. Real couples average about 14 cm apart (CDC: the average US man is 175.3 cm, the average woman 161.3 cm); speed-dating matches peak at a 19 cm gap; and people rate a 1.09:1 ratio — the man about 9% taller — as the best-looking, which is roughly 15 cm at average heights. Below 5 cm you are nearly level; above 25 cm you are in the range real couples choose less often than chance would predict.',
+      },
+      {
+        question: 'What is the average height difference between a husband and wife?',
+        answer:
+          'About 14 cm (5.5 in). The CDC\'s measured averages put the US man at 175.3 cm and the US woman at 161.3 cm, a gap of 14 cm, and the newer NHANES cycle (2021–2023) gives almost identical figures. In the UK, a study of 12,502 couples in the Millennium Cohort Study found a mean gap of 14.11 cm, with the man taller in 92.5% of couples.',
+      },
+      {
+        question: 'Is it OK for the woman to be taller than the man?',
+        answer:
+          'Yes — and it is more common than the surveys suggest. In the UK cohort study, the woman was taller than the man (or the pair was level) in 7.5% of couples. Surveys are stricter than behaviour: only 4% of women in one study said they would accept a partner shorter than themselves, yet couples like Nicole Kidman (180 cm) and Keith Urban (178 cm) — where she is taller — are entirely unremarkable in practice. The preference is real; so is the fact that millions of couples ignore it.',
+      },
+      {
+        question: 'Does height difference affect relationship happiness?',
+        answer:
+          'Barely, as far as the research can tell. In Stulp\'s satisfaction study, women were most satisfied when their partner was 21 cm taller and men when they were 8 cm taller — but satisfaction with partner height is a narrow measure, and the same research group found that stated height preferences translate into actual pairings only modestly. Height shapes first impressions and initial attraction; among the things that predict whether a relationship lasts, it barely registers.',
+      },
+      {
+        question: 'How do you measure the height difference between partners?',
+        answer:
+          'Barefoot, on a hard floor, standing back to back — mark the top of each head on a wall with a book held level, then measure from the floor to each mark and subtract. Shoes change the answer: a 5 cm heel moves a 14 cm gap to 9 cm, so always measure barefoot first. For the visual comparison, add both heights to the visualiser at the top of this page and it will draw the gap to scale.',
+      },
+      {
+        question: 'What height difference is too much for a couple?',
+        answer:
+          'There is no medical or social limit, but research draws a soft line at 25 cm. In a study of 12,502 UK couples, gaps of 25 cm or more appeared in 13.9% of pairs, less than the 15.7% chance would predict — the "male-not-too-tall" norm. In practice, gaps above 25 cm mean small adjustments: kissing on tiptoe, photos with one partner seated or half a step behind, and dancing with a more open frame. Couples with gaps of 30–40 cm manage all of it routinely.',
+      },
+    ],
+    sources: [
+      {
+        title: 'The height of choosiness — Stulp et al. (2013), Animal Behaviour',
+        url: 'https://www.researchgate.net/publication/236670565_The_height_of_choosiness_Mutual_mate_choice_for_stature_results_in_suboptimal_pair_formation_for_both_sexes',
+        description: '5,782 speed-daters, 128,104 choices: women most likely to choose a partner 25 cm taller; men most likely to choose women 7 cm shorter; matches peak at a 19 cm gap.',
+      },
+      {
+        title: 'Are Human Mating Preferences with Respect to Height Reflected in Actual Pairings? — Stulp et al. (2013), PLoS ONE',
+        url: 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0054186',
+        description: '12,502 UK couples: mean gap 14.11 cm, man taller in 92.5%; male-taller and male-not-too-tall norms; preferences translate into pairings only modestly.',
+      },
+      {
+        title: 'Women want taller men more than men want shorter women — Stulp, Buunk & Pollet (2013), Personality and Individual Differences',
+        url: 'https://www.sciencedirect.com/science/article/abs/pii/S0191886913000020',
+        description: 'N=650 students: women most satisfied when their partner was 21 cm taller; men most satisfied when 8 cm taller; women more selective and more consistent.',
+      },
+      {
+        title: 'Body Measurements — CDC FastStats (NHANES)',
+        url: 'https://www.cdc.gov/nchs/fastats/body-measurements.htm',
+        description: 'CDC measured averages: US men 175.3 cm, US women 161.3 cm (NHANES 2015–2018); the 2021–2023 cycle gives 175.0 cm and 161.3 cm — the ~14 cm gap is unchanged.',
+      },
+      {
+        title: 'Conditional mate preferences: Factors influencing preferences for height — Salska et al. (2008)',
+        url: 'https://www.sciencedirect.com/science/article/pii/S0191886907002814',
+        description: '2,000 personal ads + 382 undergraduates: only 23% of men and 4% of women would accept a relationship where the woman was taller.',
+      },
+      {
+        title: 'Shorter Women Are More Dissatisfied with Their Height — Perkins, Hayes & Talbot (2021), Obesities',
+        url: 'https://www.mdpi.com/2673-4168/1/3/17',
+        description: 'N=172 Australian women: 84% preferred a romantic partner taller than themselves; 57% would not date someone shorter than them.',
+      },
+      {
+        title: 'You May Need To Revise Your Expectations About Your Perfect Partner’s Height — IFLScience',
+        url: 'https://www.iflscience.com/you-may-need-to-revise-your-expectations-about-your-perfect-partners-height-69340',
+        description: 'Cross-cultural study (500+ people, Canada/Cuba/Norway/US): men preferred women 2.5 cm shorter than the average woman; women wanted men 2.3 cm taller than the average man.',
+      },
+      {
+        title: 'Ideal Height Difference for Couples: What Research Says — ComparingHeights',
+        url: 'https://comparingheights.org/articles/ideal-height-difference-couples/',
+        description: 'Pawlowski’s 1.09:1 ratio — people rate the man about 9% taller as best-looking; ~15 cm gap at average heights; an aesthetic preference, not a rule for happiness.',
+      },
+      {
+        title: 'Zendaya Height vs Tom Holland Height — ComparingHeights',
+        url: 'https://comparingheights.org/articles/zendaya-height-vs-tom-holland-height/',
+        description: 'Zendaya 178 cm (5 ft 10 in, her own figure) vs Tom Holland 173 cm (5 ft 8 in) — a 5 cm gap; the same figures used in this guide and in our Zendaya vs Tom Holland article.',
+      },
+      {
+        title: 'Couple Height Difference: The Science, Psychology & Ideal Height Gap Explained — HeightGap',
+        url: 'https://heightgap.com/blog/couple-height-difference-science-and-psychology/',
+        description: 'Competing guide covering the same studies (Stulp, CDC 175.3/161.3, male-taller norm) with its own couple comparison tool; our edge is the live visualiser and the verified celebrity figures.',
+      },
+    ],
+    relatedSlugs: ['celebrity-couples-biggest-height-differences', 'zendaya-height-vs-tom-holland', 'tall-woman-short-man-height-comparison', 'what-is-considered-tall-for-a-woman', 'is-6-feet-rare-height-percentiles', 'how-to-measure-your-height-accurately'],
+  },
 ];
 
