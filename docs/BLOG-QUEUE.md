@@ -96,7 +96,7 @@ the 2026-11-06 direction). These run AFTER the 4 unchecked backlog topics above
 still gets its own fresh keyword pass before writing (standing instruction
 2026-10-28).
 
-- [ ] #41 `taylor-swift-height-comparison` — Taylor Swift's Height (5'10") vs Travis Kelce (6'5") & Sabrina Carpenter (5'0"), Visualized (celebrities) — Swift must be shown as the 178–180 cm range (she has given both figures herself); Kelce 196 cm, Carpenter 152 cm; same click-capture play as #38 Zendaya / #39 Brad Pitt
+- [x] #41 `taylor-swift-height-comparison` — Taylor Swift's Height (5'10") vs Travis Kelce (6'5") & Sabrina Carpenter (5'0"), Visualized (celebrities) — Swift must be shown as the 178–180 cm range (she has given both figures herself); Kelce 196 cm, Carpenter 152 cm; same click-capture play as #38 Zendaya / #39 Brad Pitt — published 2026-12-14 (with 3 site-rendered screenshots)
 - [ ] #42 `attack-on-titan-character-heights` — Attack on Titan Character Heights Compared: Eren, Levi, Erwin & the Titans Visualized (anime) — Year 850 baseline (Eren/Mikasa 170, Levi 160, Erwin 188, Historia 145); post-skip figures in text; Titans need the 1:10-scale approach from #30; new AoT game launches Dec 2026
 - [ ] #43 `naruto-character-heights` — Naruto Character Heights: Team 7 Then & Now, Visualized (anime) — Part 2 baseline (Naruto 166 → adult 180, Sasuke 168 → 182, Kakashi 181, Jiraiya 191, Jugo 202); growth-story hook
 - [ ] #44 `statue-of-liberty-height-vs-human` — Statue of Liberty Height vs Human: 93 m or 46 m? Settled & Visualized (objects) — NPS figures: 93 m ground-to-torch, statue alone 46 m; the most-often-misquoted landmark figure; 1:10-scale screenshots like #30

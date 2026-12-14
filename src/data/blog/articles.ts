@@ -9498,5 +9498,209 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     ],
     relatedSlugs: ['celebrity-couples-biggest-height-differences', 'zendaya-height-vs-tom-holland', 'tall-woman-short-man-height-comparison', 'what-is-considered-tall-for-a-woman', 'is-6-feet-rare-height-percentiles', 'how-to-measure-your-height-accurately'],
   },
+  {
+    slug: 'taylor-swift-height-comparison',
+    title: "Taylor Swift's Height (5'10\") vs Travis Kelce (6'5\") & Sabrina Carpenter (5'0\"), Visualised",
+    h1: "Taylor Swift vs Travis Kelce vs Sabrina Carpenter: A 44 cm Ladder, Drawn to Scale",
+    description:
+      "Taylor Swift is reported at 5'10\" (178 cm) — though she has also said 5'11\" (180 cm) herself — next to Travis Kelce's listed 6'5\" (196 cm) and Sabrina Carpenter's self-reported 5'0\" (152 cm). This article draws all three to scale on a shared baseline, settles what the 178 vs 180 cm dispute actually means for the gaps, puts Swift against the average US woman, and explains why heels make every photograph of the trio look more dramatic than the barefoot numbers.",
+    category: 'celebrities',
+    author: SITE_AUTHOR,
+    publishedDate: '2026-12-14T09:00:00Z',
+    updatedDate: '2026-12-14T09:00:00Z',
+    readingTimeMinutes: 8,
+    quickAnswer: {
+      summary:
+        "Taylor Swift is reported at 5'10\" (178 cm), with a genuine one-inch dispute attached: she told Entertainment Weekly in 2008 that she is 5'11\" (180 cm), gave Vanity Fair five-foot-ten in 2013, then told People in 2015 she had grown an inch in her mid-twenties. Billboard's artist profile lists 5'11\"; most magazines and this site's own tallest-female-celebrities chart use 5'10\". Travis Kelce is listed by the Kansas City Chiefs at 6'5\" (196 cm), though his 2013 pre-draft measurement was 6 ft 4 7/8 in (about 195 cm). Sabrina Carpenter is 5'0\" (152 cm) by her own account, stated in WIRED's Autocomplete Interview in December 2021 and sung in 'Taste' — 'five feet to be exact'. On the charted figures the gaps are 18 cm between Swift and Kelce, 26 cm between Swift and Carpenter, and a full 44 cm from Carpenter to Kelce. If Swift is really 180 cm, the Kelce gap shrinks to 16 cm and the Carpenter gap grows to 28 cm.",
+      keyTakeaway:
+        "Quote Swift as 5'10\" (178 cm) with the 5'11\" claim flagged, Kelce as a listed 6'5\" (196 cm), and Carpenter as a self-reported 5'0\" (152 cm). None of the three is a published barefoot measurement, and the honest answer for Swift is a range — 178 to 180 cm — because she has given both numbers herself. Either way, she stands about 17 cm above the average US woman and 26 cm above her former Eras Tour opener.",
+      dataPoints: [
+        { label: 'Taylor Swift (reported)', value: "5'10\" (178 cm) charted; she has also said 5'11\" (180 cm)" },
+        { label: 'Travis Kelce (listed)', value: "6'5\" (196 cm) Chiefs listing; measured 6 ft 4 7/8 in pre-draft" },
+        { label: 'Sabrina Carpenter (self-reported)', value: "5'0\" (152 cm) — her own words, WIRED 2021" },
+        { label: 'Swift vs Kelce gap', value: '18 cm (7 in) on charted figures; 16 cm if Swift is 180 cm' },
+        { label: 'Swift vs Carpenter gap', value: '26 cm (about 10 in); 28 cm if Swift is 180 cm' },
+        { label: 'Swift vs the average US woman', value: '178 cm vs about 161 cm — roughly 17 cm taller' },
+      ],
+    },
+    featuredEntities: [
+      { category: 'human', id: 'female', customHeightCm: 178, label: 'Taylor Swift (reported)' },
+      { category: 'human', id: 'male', customHeightCm: 196, label: 'Travis Kelce (listed)' },
+      { category: 'human', id: 'female', customHeightCm: 152, label: 'Sabrina Carpenter (self-reported)' },
+      { category: 'human', id: 'female', customHeightCm: 161, label: 'Average US woman' },
+    ],
+    toolActionTitle: 'See the 44 cm ladder on the chart',
+    toolActionDescription:
+      'The visualiser above is preloaded with Taylor Swift (178 cm, reported), Travis Kelce (196 cm, listed), Sabrina Carpenter (152 cm, self-reported) and the average US woman (161 cm). Add your own height and see where you stand on the ladder.',
+    comparisonTable: {
+      caption: 'The trio on the figures this article charts, with the competing claims kept visible. None of the three heights is a verified barefoot measurement.',
+      headers: ['Person', 'Charted height', 'Competing figure', 'Notes'],
+      rows: [
+        ['Taylor Swift', "5'10\" (178 cm)", "5'11\" (180 cm)", 'She has given both herself: Entertainment Weekly 2008 vs Vanity Fair 2013; Billboard lists 5\'11"'],
+        ['Travis Kelce', "6'5\" (196 cm)", '6 ft 4 7/8 in (about 195 cm)', 'Chiefs/NFL listing vs his 2013 pre-draft measurement'],
+        ['Sabrina Carpenter', "5'0\" (152 cm)", "About 4'11 3/4\" (151.8 cm)", 'Her own statement, WIRED December 2021; photo-based estimates sit a fraction lower'],
+        ['Average US woman', "5'3.5\" (about 161 cm)", '—', 'CDC/NHANES measured data, August 2021 to August 2023: 161.3 cm'],
+        ['Swift–Kelce gap', '18 cm (7 in)', '16 cm', 'Depends entirely on which Swift figure you use'],
+        ['Swift–Carpenter gap', '26 cm (about 10 in)', '28 cm', 'The Eras Tour opener visual, drawn to scale below'],
+        ['Carpenter–Kelce span', '44 cm (about 17 in)', '—', 'The full ladder from shortest to tallest'],
+      ],
+    },
+    contentSections: [
+      {
+        id: 'the-numbers',
+        heading: "How Tall Is Taylor Swift? The 5'10\" vs 5'11\" Dispute, in Her Own Words",
+        subheading: 'The disagreement is unusual because it comes from Swift herself — she has given both numbers in interviews.',
+        paragraphs: [
+          "Start with the answer most people came for. Taylor Swift is reported at 5'10\" (178 cm), and that is the figure charted throughout this article and in this site's tallest-female-celebrities ranking. But it comes with an asterisk that almost no other pop star carries: Swift herself has also claimed 5'11\" (180 cm). In a 2008 Entertainment Weekly profile she said, in effect, I am 5'11\", so when I wear heels it is a really good view. Five years later, in Vanity Fair in 2013, she gave her height as five-foot-ten. Then in 2015 she told People she had grown an inch in the previous year, in her mid-twenties, joking that she was the latest developing human in the world — which, added to five-foot-ten, lands back on 5'11\".",
+          "The listings split exactly along that fault line. Billboard's artist profile lists 5'11\" (180 cm), and many biographies repeat it. A large share of magazines, fan references and height trackers print 5'10\" (178 cm) instead. Photo-based estimates, which compare her against people and objects of known height in event photographs, tend to land at or slightly below 178 cm — one widely cited estimate puts her around 5'9.25\" — but an estimate is not a measurement, and this article does not use it as the baseline. What can be said honestly is that the public record supports a range, 178 to 180 cm, and that any page printing one number without mentioning the other is hiding a real disagreement.",
+          "Why chart 178 cm, then? Two reasons. First, consistency: this site's tallest-female-celebrities article already charts Swift at 178 cm and flags the 180 cm claim, and two articles on the same site should not quietly use different heights for the same person. Second, 178 cm is the more conservative of her own two statements, and for a comparison tool the conservative figure is the safer one to draw. The practical difference is small — one inch — but it moves every gap in this article by 2 cm, so each gap below is given both ways. That is the whole dispute: not whether Swift is tall, which she plainly is, but whether the ladder you are about to see is 44 cm tall or 46 cm tall at the Swift rung.",
+        ],
+        callout: {
+          title: 'The figure to quote',
+          text: "Taylor Swift: 5'10\" (178 cm) reported, with her own 5'11\" (180 cm) claim flagged. Travis Kelce: 6'5\" (196 cm) listed. Sabrina Carpenter: 5'0\" (152 cm) self-reported. Gaps: 18 cm and 26 cm on the charted figures.",
+          type: 'stat',
+        },
+      },
+      {
+        id: 'vs-kelce',
+        heading: "Swift vs Travis Kelce: The 18 cm Couple Gap",
+        subheading: "A listed 6'5\" tight end next to a reported 5'10\" pop star — and the rare celebrity couple where the listing is the solid number.",
+        paragraphs: [
+          "Here is the headline visual: Sabrina Carpenter at 152 cm, Taylor Swift at 178 cm and Travis Kelce at 196 cm, standing on a shared baseline at true scale. The Swift–Kelce gap is 18 cm, about seven inches. In visual terms, Swift's head reaches roughly to Kelce's chin-to-mouth level — the classic tall-couple photograph, except that here both figures are barefoot and neither is standing on a step, a kerb or a red-carpet riser. If Swift is really 180 cm, the gap is 16 cm and her head sits a fraction higher; the picture barely changes, which is why the one-inch dispute matters to databases more than to photographs.",
+          "Kelce's figure is the most solid of the three, with the usual athlete-listing caveat. The Kansas City Chiefs and the NFL list him at 6'5\" (196 cm) and 250 lb, and that is the number Wikipedia and most major outlets carry. His actual pre-draft measurement in the 2013 combine and pro-day circuit was 6 ft 4 7/8 in — about 195 cm — measured in socks, the way teams measure before roster pages round up. So the honest version is: listed 196 cm, measured just under it. This article charts the listed 196 cm because that is the figure every broadcast graphic uses, and flags the measurement here rather than silently swapping it in.",
+          "The couple context is why this gap gets searched at all. Swift and Kelce took their relationship public in September 2023, when she attended a Chiefs game, and announced their engagement on 26 August 2025 with a joint Instagram post captioned 'Your English teacher and your gym teacher are getting married.' The photographs since then — stadium suites, award shows, the engagement photos themselves — almost always show Swift in heels, which compresses an 18 cm gap into something that looks like 5 to 8 cm. The chart below strips the footwear away. For the opposite arrangement, where the woman is the taller of the pair by 5 cm, see this site's Zendaya and Tom Holland comparison: same 178 cm woman, completely different photograph.",
+        ],
+        image: {
+          src: '/assets/blog/taylor-swift-height-comparison/trio.webp',
+          alt: 'Height comparison chart showing Sabrina Carpenter at 152 cm, Taylor Swift at 178 cm and Travis Kelce at 196 cm on a shared baseline',
+          caption: 'The 44 cm ladder: Sabrina Carpenter 152 cm (self-reported), Taylor Swift 178 cm (reported) and Travis Kelce 196 cm (listed). The Swift–Kelce gap is 18 cm; the Swift–Carpenter gap is 26 cm.',
+        },
+      },
+      {
+        id: 'vs-carpenter',
+        heading: "Swift vs Sabrina Carpenter: The 26 cm Eras Tour Gap",
+        subheading: "Five feet to be exact, next to five-foot-ten — the opener pairing that turned a height difference into a meme.",
+        paragraphs: [
+          "If the Kelce gap is the one people search for, the Carpenter gap is the one people have seen. Sabrina Carpenter opened for Swift on the Latin American leg of the Eras Tour in 2023 and the Australia and Singapore legs in early 2024, and the side-by-side photographs from that tour — most famously in Sydney on 23 February 2024, when bad weather cancelled Carpenter's opening set and Swift brought her out during the surprise-song segment for a 'White Horse' and 'Coney Island' mashup — put a 26 cm difference on the same stage, in the same frame, again and again. Twenty-six centimetres is about ten inches: on the chart, the top of Carpenter's head reaches roughly Swift's shoulder line.",
+          "Carpenter's figure is, paradoxically, the best-sourced of the three despite being the smallest. She confirmed 5'0\" (152 cm) herself in WIRED's Autocomplete Interview, released on 10 December 2021: she was about 4'10\" or 4'11\" through most of Girl Meets World, reached five feet around a Macy's Thanksgiving Day Parade appearance, and has not grown since. She repeated it on Instagram in February 2021 and then wrote it into a song — 'five feet to be exact', in 'Taste' from Short n' Sweet in 2024. IMDb lists the same 5'0\" (1.52 m). Photo-based estimates put her a fraction lower, around 4'11 3/4\" (151.8 cm), which would widen the gap by less than half a centimetre. Ignore any listing that puts her at 5'5\" or taller; it contradicts her own repeated statement and every credible source.",
+          "The reason the pairing reads as so dramatic is that both women lean into it. Carpenter's stage look is built on platform heels that add roughly 10 to 15 cm, and her lyrics joke about her height constantly; Swift's stage boots do the same work at the other end of the ladder. Photographed together in performance footwear, the 26 cm barefoot gap can shrink or stretch by several centimetres depending on who is wearing the taller heel that night. Drawn barefoot, as here, it is simply one of the largest height gaps between two headline pop stars of the same generation — and, if Swift is 180 cm rather than 178 cm, it is 28 cm, not 26 cm.",
+        ],
+      },
+      {
+        id: 'vs-average',
+        heading: 'Swift vs the Average Woman: How Tall 5\'10" Really Is',
+        subheading: 'About 17 cm above the measured US average — taller than the average man in most countries, let alone the average woman.',
+        paragraphs: [
+          "The comparison that puts Swift's height in its proper context is not Kelce or Carpenter; it is the average woman. The CDC's National Health and Nutrition Examination Survey, which measures a nationally representative sample rather than asking people, put the average US woman aged 20 and over at 63.5 inches — 161.3 cm — in its August 2021 to August 2023 cycle. Charted at 161 cm, she stands between Carpenter and Swift, and the spacing tells the story: Carpenter is about 9 cm below average, Swift about 17 cm above it. Swift is nearly twice as far from the average as Carpenter is, in the direction people notice less because tall women in pop are photographed next to tall men.",
+          "Seventeen centimetres is a lot. It is roughly the difference between the average US woman and the average US man, who measures about 175 cm on the same CDC basis — meaning Swift at 178 cm stands about 3 cm taller than the average American man, and at 180 cm about 5 cm taller. In percentile terms she is well beyond the 99th percentile for women; this site's guide to what counts as tall for a woman puts the tall threshold at about 170 cm, and Swift clears it by 8 to 10 cm. That is why she reads as statuesque even in flat shoes and group photographs: she is not slightly above average, she is a full head-and-shoulders category above it.",
+          "It also explains the visual trick of her career. A 178 cm woman in 10 cm stage heels photographs at about 188 cm — taller than most leading men, taller than the average NBA guard is not, but taller than almost everyone she shares a stage with except Kelce. Which brings the article to the last piece of the puzzle: the footwear that makes every real-world photograph of this trio different from the charts above.",
+        ],
+        image: {
+          src: '/assets/blog/taylor-swift-height-comparison/vs-average.webp',
+          alt: 'Height comparison chart showing Sabrina Carpenter at 152 cm, the average US woman at 161 cm and Taylor Swift at 178 cm',
+          caption: 'Against the measured average: Sabrina Carpenter 152 cm sits about 9 cm below the average US woman (161 cm, CDC/NHANES), while Taylor Swift at 178 cm stands about 17 cm above her.',
+        },
+      },
+      {
+        id: 'heels',
+        heading: 'Why She Looks Taller in Photographs: Heels, Boots and Camera Angles',
+        subheading: 'In 10 cm heels Swift photographs at about 188 cm — still shorter than Kelce, which is the point most photos hide.',
+        paragraphs: [
+          "The chart below is the red-carpet version, labelled as what it is: Swift barefoot at 178 cm, Swift in 10 cm heels at about 188 cm, and Kelce at his listed 196 cm. Two things jump out. First, even in heels she does not reach Kelce — there is still about 8 cm between them, which is why their photographs together never quite produce the eye-level couple shot that shorter gaps allow. Second, the heels move her from 17 cm above the average woman to about 27 cm above her, into territory where she towers over nearly every other woman in the frame. Most of the 'how is she that tall?' reaction to Swift photographs is this 10 cm, plus camera angles that shoot slightly upward at stage performers.",
+          "Carpenter runs the same play from the other end. Her platform heels regularly add 10 to 15 cm, taking a 152 cm singer to roughly 162–167 cm on stage — around average height, which is precisely the point of the styling. Put both women in performance footwear and the photographed gap depends entirely on whose heel is taller that night; put them barefoot on a baseline and it is 26 cm, every time. Neither photograph is lying, exactly, but only one of them is measuring height. The rest is measuring shoes.",
+          "So, the honest summary of the whole ladder. Taylor Swift: 178 cm charted, 180 cm claimed, either way one of the tallest women in pop. Travis Kelce: 196 cm listed, about 195 cm measured, a genuine 6'5\"-class athlete. Sabrina Carpenter: 152 cm by her own cheerful account, five feet to be exact. The gaps — 18 cm, 26 cm, 44 cm end to end — are real, and they are exactly as dramatic as the charts show and no more. Everything beyond that in the photographs is footwear, angles and the fact that we rarely see three people this far apart in height standing on the same flat floor.",
+        ],
+        image: {
+          src: '/assets/blog/taylor-swift-height-comparison/heels.webp',
+          alt: 'Height comparison chart showing Taylor Swift at 178 cm, Taylor Swift in 10 cm heels at about 188 cm and Travis Kelce at 196 cm',
+          caption: 'The heels illusion, labelled: Taylor Swift barefoot at 178 cm, in 10 cm heels at about 188 cm, next to Travis Kelce at 196 cm. Even in heels she stays about 8 cm below him — the photographed gap is footwear, not height.',
+        },
+        callout: {
+          title: 'How to quote these heights',
+          text: "Swift 5'10\" (178 cm) reported, 5'11\" (180 cm) also claimed by Swift herself. Kelce 6'5\" (196 cm) listed, measured just under it. Carpenter 5'0\" (152 cm) self-reported. Gaps of 18 cm and 26 cm follow from the charted figures.",
+          type: 'tip',
+        },
+      },
+    ],
+    faq: [
+      {
+        question: "Is Taylor Swift 5'10\" or 5'11\"?",
+        answer:
+          "Both figures come from Swift herself. She told Entertainment Weekly in 2008 that she is 5'11\" (180 cm), gave Vanity Fair five-foot-ten (178 cm) in 2013, and told People in 2015 she had grown an inch in her mid-twenties. Billboard lists 5'11\"; most magazines and this site chart 5'10\". The honest answer is a range of 178 to 180 cm, since no verified barefoot measurement has been published.",
+      },
+      {
+        question: 'How tall is Taylor Swift in centimetres?',
+        answer:
+          "178 cm on the most widely reported figure (5'10\"), or 180 cm on the 5'11\" figure she has also claimed and Billboard lists. Either way she stands about 17 to 19 cm above the average US woman, who measures about 161 cm in CDC/NHANES data.",
+      },
+      {
+        question: 'How much taller is Travis Kelce than Taylor Swift?',
+        answer:
+          "About 18 cm (7 inches) on the charted figures — Kelce listed at 6'5\" (196 cm) against Swift reported at 5'10\" (178 cm). If Swift is really 5'11\" (180 cm), the gap is 16 cm. Kelce's 2013 pre-draft measurement was 6 ft 4 7/8 in, just under his listed height, which would trim the gap by about another centimetre.",
+      },
+      {
+        question: 'How much taller is Taylor Swift than Sabrina Carpenter?',
+        answer:
+          "About 26 cm (roughly 10 inches): Swift at a reported 178 cm against Carpenter's self-reported 5'0\" (152 cm), which Carpenter confirmed in WIRED's Autocomplete Interview in December 2021 and sings about in 'Taste' — 'five feet to be exact'. If Swift is 180 cm, the gap is 28 cm. The pair shared Eras Tour stages in 2023 and 2024, which is where most of the side-by-side photographs come from.",
+      },
+      {
+        question: 'Is Taylor Swift taller than the average man?',
+        answer:
+          'Yes. The average US man measures about 175 cm (5\'9") in CDC/NHANES data, so Swift at 178 cm stands about 3 cm taller than him — and about 17 cm taller than the average US woman at roughly 161 cm. In 10 cm heels she photographs at about 188 cm, though she still stays below Travis Kelce\'s listed 196 cm.',
+      },
+      {
+        question: 'How tall is Taylor Swift without heels?',
+        answer:
+          "178 cm (5'10\") on the reported figure charted here, with her own 180 cm (5'11\") claim flagged. Her stage boots and red-carpet heels regularly add 10 to 15 cm, so in photographs she often appears around 188 to 193 cm. The barefoot figure is the reported one; the photographed figure is mostly footwear.",
+      },
+    ],
+    sources: [
+      {
+        title: 'How Tall Is Taylor Swift? — HeightComparison3D',
+        url: 'https://heightcomparison3d.com/height/taylor-swift',
+        description: "Lists Swift at 180 cm from her Billboard artist profile and notes the widely reported 178 cm alternative — the two-number split this article is built around.",
+      },
+      {
+        title: 'Taylor Swift Height vs Selena Gomez Height — ComparingHeights',
+        url: 'https://comparingheights.org/articles/taylor-swift-height-vs-selena-gomez-height/',
+        description: "Traces the dispute to Swift's own interviews: Entertainment Weekly 2008 (5'11\"), Vanity Fair 2013 (5'10\") and People 2015 (grown an inch), and notes specialist trackers land on 178 cm.",
+      },
+      {
+        title: 'How Tall Is Taylor Swift? — HowTallAreThey',
+        url: 'https://howtallarethey.net/taylor-swift-height/',
+        description: "Uses 178 cm as the safest widely used figure, notes she has given both numbers herself, and covers the Kelce comparison.",
+      },
+      {
+        title: 'Travis Kelce — Wikipedia',
+        url: 'https://en.wikipedia.org/wiki/Travis_Kelce',
+        description: "Listed height 6 ft 5 in (1.96 m) for the Kansas City Chiefs, with the 2013 pre-draft measurable of 6 ft 4 7/8 in (1.95 m) recorded alongside it.",
+      },
+      {
+        title: 'Sabrina Carpenter Height — TallFactFile',
+        url: 'https://tallfactfile.com/sabrina-carpenter-height/',
+        description: "Carpenter at 5'0\" (152 cm) from her own 2021 WIRED Autocomplete Interview statement, with the 'five feet to be exact' lyric from 'Taste' (2024).",
+      },
+      {
+        title: 'How Tall Is Sabrina Carpenter in Feet — USACelebs',
+        url: 'https://usacelebs.com/how-tall-is-sabrina-carpenter-in-feet/',
+        description: "The WIRED interview of 10 December 2021 in detail: 4'10\"–4'11\" during Girl Meets World, five feet reached around the Macy's Thanksgiving Day Parade, IMDb listing the same 5'0\" (1.52 m).",
+      },
+      {
+        title: 'Taylor Swift and Travis Kelce Are Engaged — The Knot',
+        url: 'https://www.theknot.com/content/travis-kelce-relationship',
+        description: "Engagement announced 26 August 2025 with the 'Your English teacher and your gym teacher are getting married' post; relationship public since her first Chiefs game on 24 September 2023.",
+      },
+      {
+        title: "Taylor Swift Brings Out Sabrina Carpenter at New Orleans Show — Rolling Stone India",
+        url: 'https://rollingstoneindia.com/see-taylor-swift-bring-out-sabrina-carpenter-for-espresso-mash-up-at-new-orleans-show/',
+        description: 'Carpenter as Eras Tour opener in late 2023 (Latin America) and early 2024 (Australia and Singapore), including the 23 February 2024 Sydney surprise-song mashup.',
+      },
+      {
+        title: 'CDC/NCHS Anthropometric Reference Data, August 2021–August 2023',
+        url: 'https://stacks.cdc.gov/view/cdc/174595',
+        description: 'Measured mean height for US women aged 20 and over: 63.5 inches (161.3 cm); US men 68.9 inches (about 175 cm). The average-woman baseline charted at 161 cm.',
+      },
+    ],
+    relatedSlugs: ['zendaya-height-vs-tom-holland', 'tallest-female-celebrities-height-comparison', 'couple-height-difference-guide', 'celebrity-couples-biggest-height-differences', 'what-is-considered-tall-for-a-woman', 'shortest-celebrities-height-comparison'],
+  },
 ];
-
