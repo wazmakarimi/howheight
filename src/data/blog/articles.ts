@@ -9703,4 +9703,232 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     ],
     relatedSlugs: ['zendaya-height-vs-tom-holland', 'tallest-female-celebrities-height-comparison', 'couple-height-difference-guide', 'celebrity-couples-biggest-height-differences', 'what-is-considered-tall-for-a-woman', 'shortest-celebrities-height-comparison'],
   },
+  {
+    slug: 'attack-on-titan-character-heights',
+    title: 'Attack on Titan Character Heights Compared: Eren, Levi, Erwin & the Titans Visualized',
+    h1: "Attack on Titan Character Heights: Eren and Mikasa Are Exactly the Same Height — and Levi Is 5'3\"",
+    description:
+      "How tall is Eren Yeager? 170 cm (5'7\") in the year 850, and 183 cm (6'0\") after the timeskip. Mikasa matches him centimetre for centimetre at 170 cm, Levi Ackerman is just 160 cm (5'3\"), Erwin Smith stands 188 cm (6'2\"), and the Colossal Titan towers at 60 m. Every main Attack on Titan character and Titan height, verified from the official guidebooks and drawn to scale.",
+    category: 'anime',
+    author: SITE_AUTHOR,
+    publishedDate: '2026-12-17T09:00:00Z',
+    updatedDate: '2026-12-17T09:00:00Z',
+    readingTimeMinutes: 8,
+    quickAnswer: {
+      summary:
+        "In the year 850, when most of Attack on Titan takes place, Eren Yeager and Mikasa Ackerman are both exactly 170 cm (5'7\") — a dead tie between the two leads. Armin Arlert is 163 cm (5'4\"), and Levi Ackerman, humanity's strongest soldier, is just 160 cm (5'3\"), a full 28 cm shorter than his commander Erwin Smith at 188 cm (6'2\"). The shortest main character is Historia Reiss at 145 cm (4'9\"); the tallest cadet is Bertholdt Hoover at 192 cm (6'4\"). After the four-year timeskip to 854 the cadets have grown: Eren reaches 183 cm (6'0\"), Mikasa 176 cm (5'9\") and Armin 169 cm (5'7\"), while Levi stays 160 cm. Above them all stand the Titans, from the 4 m Cart Titan to the 60 m Colossal Titan, which peers over the 50 m Walls.",
+      keyTakeaway:
+        'Two numbers circulate for most of this cast because the official books profile them twice: the Attack on Titan Guidebook gives year-850 heights (the cadets at about 15), and the Character Encyclopedia FINAL gives year-854 heights after the timeskip. Chart one baseline and say which — this article charts 850 and carries 854 in the table. On either baseline, Levi at 160 cm is shorter than the teenagers he commands, and the Colossal Titan at 60 m is about 35 times the height of the human who inherits it.',
+      dataPoints: [
+        { label: 'Eren Yeager', value: "170 cm (5'7\") in 850 → 183 cm (6'0\") in 854" },
+        { label: 'Mikasa Ackerman', value: "170 cm (5'7\") in 850 — exactly Eren's height → 176 cm in 854" },
+        { label: 'Levi Ackerman', value: "160 cm (5'3\") — unchanged across the timeskip" },
+        { label: 'Erwin Smith', value: "188 cm (6'2\") — 28 cm taller than Levi" },
+        { label: 'Historia Reiss (shortest)', value: "145 cm (4'9\")" },
+        { label: 'Colossal Titan / the Walls', value: '60 m vs about 50 m — it clears the Walls by roughly 10 m' },
+      ],
+    },
+    featuredEntities: [
+      { category: 'human', id: 'male', customHeightCm: 170, label: 'Eren Yeager (850)' },
+      { category: 'human', id: 'female', customHeightCm: 170, label: 'Mikasa Ackerman (850)' },
+      { category: 'human', id: 'male', customHeightCm: 160, label: 'Levi Ackerman' },
+      { category: 'human', id: 'male', customHeightCm: 188, label: 'Erwin Smith' },
+    ],
+    toolActionTitle: 'Compare the Attack on Titan cast against your own height',
+    toolActionDescription:
+      'The visualiser above is preloaded with the year-850 figures: Eren (170 cm), Mikasa (170 cm), Levi (160 cm) and Erwin (188 cm). Add your own height and see where you stand — and try 183 cm to see the post-timeskip Eren next to his captain.',
+    comparisonTable: {
+      caption: 'Official guidebook heights. Year 850 is the baseline charted in this article; year 854 is the post-timeskip figure where the Character Encyclopedia FINAL publishes one. A dash means no second figure exists.',
+      headers: ['Character', 'Year 850', 'Year 854', 'Notes'],
+      rows: [
+        ['Bertholdt Hoover', "192 cm (6'4\")", '—', 'Tallest of the 104th; Colossal Titan holder'],
+        ['Erwin Smith', "188 cm (6'2\")", '—', 'Survey Corps commander'],
+        ['Reiner Braun', "185 cm (6'1\")", "188 cm (6'2\")", 'Armored Titan holder'],
+        ['Zeke Yeager', "183 cm (6'0\")", '—', 'Beast Titan holder, Eren\u2019s half-brother'],
+        ['Jean Kirstein', "175 cm (5'9\")", "190 cm (6'3\")", 'Grew 15 cm across the timeskip'],
+        ['Ymir', "172 cm (5'8\")", '—', 'Jaw Titan holder'],
+        ['Eren Yeager', "170 cm (5'7\")", "183 cm (6'0\")", 'Grew 13 cm; Attack Titan holder'],
+        ['Mikasa Ackerman', "170 cm (5'7\")", "176 cm (5'9\")", 'Exactly Eren\u2019s height in 850'],
+        ['Hange Zoë', "170 cm (5'7\")", '—', 'Survey Corps section commander, later commander'],
+        ['Sasha Blouse', "168 cm (5'6\")", "173 cm (5'8\")", 'Hunter-turned-soldier'],
+        ['Armin Arlert', "163 cm (5'4\")", "169 cm (5'7\")", 'Later inherits the Colossal Titan'],
+        ['Levi Ackerman', "160 cm (5'3\")", "160 cm (5'3\")", 'Humanity\u2019s strongest soldier; never grows'],
+        ['Connie Springer', "158 cm (5'2\")", "180 cm (5'11\")", 'Biggest growth in the cast: +22 cm'],
+        ['Annie Leonhart', "153 cm (5'0\")", '—', 'Female Titan holder'],
+        ['Historia Reiss', "145 cm (4'9\")", '—', 'Shortest main character; queen of the Walls'],
+      ],
+    },
+    contentSections: [
+      {
+        id: 'the-core-four',
+        heading: 'Eren and Mikasa Are Exactly the Same Height',
+        subheading: '170 cm each in the year 850 — the most-quoted stat pairing in the fandom, and it checks out.',
+        paragraphs: [
+          "Start with the pairing everyone asks about. In the official Attack on Titan Guidebook, which profiles the cast in the year 850 when the 104th Training Corps cadets are about 15, Eren Yeager is 170 cm (5'7\") and Mikasa Ackerman is also 170 cm (5'7\"). Not approximately — exactly. The chart below draws the core four on a shared baseline and the two leads' heads land on precisely the same line, with Armin Arlert 7 cm below them at 163 cm (5'4\") and Levi Ackerman 10 cm below at 160 cm (5'3\").",
+          'That tie is a deliberate piece of character design. Mikasa is the strongest of the cadets and Eren\u2019s self-appointed protector, and the guidebook refuses to shrink her next to him: she stands eye to eye with the hero, and 7 cm above Armin, the brains of the trio. For real-world scale, 170 cm is a thoroughly ordinary height — about 5 cm below the average US man, who measures roughly 175 cm (5\'9") in the CDC\u2019s national survey. The boy who wants to wipe out the Titans starts the story shorter than the average man reading about him.',
+          'A word on method, because this series needs it more than most. Every figure in this article comes from the official books — the Guidebook (published in Japan as INSIDE and OUTSIDE) for 850 and the Character Encyclopedia FINAL for 854 — as traced by the Attack on Titan Wiki and cross-checked across independent listings. Anime proportions are not evidence: the show draws Levi looming and Mikasa slight for dramatic effect, and fan pages that measure screenshots end up printing numbers like Levi at 157.5 cm or Historia at 4\'7", neither of which appears in any official profile. The guidebook figures are 160 cm and 145 cm respectively, and those are what is charted here.',
+        ],
+        image: {
+          src: '/assets/blog/attack-on-titan-character-heights/core-four.webp',
+          alt: 'Height comparison chart showing Eren Yeager at 170 cm, Mikasa Ackerman at 170 cm, Armin Arlert at 163 cm and Levi Ackerman at 160 cm on a shared baseline',
+          caption: 'The core four at their year-850 guidebook heights: Eren 170 cm, Mikasa 170 cm, Armin 163 cm, Levi 160 cm. The two leads are a dead tie, and their captain is the shortest of the four.',
+        },
+        callout: {
+          title: 'The 170 cm tie',
+          text: 'Eren Yeager and Mikasa Ackerman are both exactly 170 cm (5\'7") in the year 850. Armin is 163 cm and Levi is 160 cm — the strongest soldier in the series is the shortest person in its core cast.',
+          type: 'stat',
+        },
+      },
+      {
+        id: 'levi-vs-erwin',
+        heading: "Levi vs Erwin: Humanity's Strongest Soldier Is 28 cm Shorter Than His Commander",
+        subheading: '160 cm against 188 cm — the widest gap between two characters who share almost every scene.',
+        paragraphs: [
+          "If the Eren–Mikasa tie is the fandom's favourite stat, Levi versus Erwin is its favourite visual. Levi Ackerman is 160 cm (5'3\") in the guidebook, and that figure never changes — he is an adult in his thirties, and the Encyclopedia FINAL leaves him exactly where he was. Erwin Smith, the Survey Corps commander he serves, is 188 cm (6'2\"). The gap between them is 28 cm, about 11 inches: on the chart below, Levi's eye line lands around Erwin's shoulder, with the 170 cm Eren standing between them as a midpoint.",
+          'The contrast is the point of both characters. Erwin is drawn and written as a monument — the charismatic commander whose speeches move armies — and 188 cm makes him taller than almost everyone he commands; only Bertholdt Hoover, at 192 cm, stands above him among the main cast in 850. Levi is the opposite construction: the single most lethal human in the story, a one-man army the Survey Corps values like a brigade, packaged at 160 cm. Even the 15-year-old Eren is 10 cm taller than his captain, and Mikasa, his fellow Ackerman, matches that. Height in this series is never a proxy for power, and Levi is the proof the author returns to again and again.',
+          'It is also worth settling the number itself, because wrong versions circulate widely. Some older fan charts list Levi at 5\'2" (157.5 cm); that figure comes from measuring anime frames, not from any official profile. The guidebook listing is 160 cm and 65 kg, confirmed independently by GameRant\u2019s character table, by height listings traced to the guidebook pages, and by character databases that reproduce the profiles. Quote 160 cm (5\'3"). The same applies at the other end of the cast: Historia Reiss is 145 cm (4\'9"), not the 4\'7" some ranked lists still print.',
+        ],
+        image: {
+          src: '/assets/blog/attack-on-titan-character-heights/levi-vs-erwin.webp',
+          alt: 'Height comparison chart showing Levi Ackerman at 160 cm, Eren Yeager at 170 cm and Erwin Smith at 188 cm',
+          caption: 'Levi Ackerman (160 cm) and Erwin Smith (188 cm), with the year-850 Eren (170 cm) between them. The 28 cm between captain and commander is the widest gap between two characters who share the screen this often.',
+        },
+      },
+      {
+        id: 'the-timeskip',
+        heading: 'The Timeskip: Why Two Heights Circulate for the Same Character',
+        subheading: 'Four years pass between 850 and 854, and the official books record the cadets growing up.',
+        paragraphs: [
+          "Search for Eren's height and you will find both 170 cm and 183 cm, each presented as the answer. Both are correct — they are just dated. The Guidebook profiles the cast in 850, when the cadets are about 15. The Character Encyclopedia FINAL profiles them in 854, after the four-year timeskip that opens the final arc, when they are about 19. Eren grows from 170 cm to 183 cm (6'0\"), a 13 cm spurt that takes him from below-average teenager to a genuinely tall young man, and 23 cm above Levi, who of course does not grow at all.",
+          "Eren is not even the biggest grower. Connie Springer jumps from 158 cm — one of the shortest boys in the 104th — to 180 cm, a 22 cm gain that is the largest in the franchise's official data. Jean Kirstein adds 15 cm, from 175 cm to 190 cm (6'3\"), becoming the tallest of the surviving cadets. Mikasa grows from 170 cm to 176 cm (5'9\"), which breaks the famous tie: by 854 Eren stands 7 cm above her. Armin goes from 163 cm to 169 cm, Sasha Blouse from 168 cm to 173 cm, and Reiner Braun from 185 cm to 188 cm. Every cadet with two published heights got taller, which is exactly what a cast of 15-year-olds becoming 19-year-olds should do.",
+          'This is why mixing baselines produces nonsense. A chart that puts 854 Eren next to 850 Jean makes Eren look like the tall one; a chart that puts 850 Eren next to 854 Jean reverses it. Several popular height pages do mix them silently, which is how arguments start. The rule used here is simple: charts show 850, the table shows both, and every figure is labelled with its year. If you are comparing yourself to a character, pick the version you mean — the 170 cm cadet or the 183 cm adult are, for height purposes, two different people.',
+        ],
+        callout: {
+          title: 'Which Eren?',
+          text: '170 cm (5\'7") is Eren at 15, in the year 850. 183 cm (6\'0") is Eren at 19, in 854. Mikasa goes 170 → 176 cm, Armin 163 → 169 cm, Connie 158 → 180 cm. Levi stays 160 cm throughout.',
+          type: 'tip',
+        },
+      },
+      {
+        id: 'the-human-spread',
+        heading: 'The Full Human Spread: 47 cm From Historia to Bertholdt',
+        subheading: 'The main cast runs from 145 cm to 192 cm — a wider range than most real classrooms.',
+        paragraphs: [
+          "Put the whole human cast in one line and it spans 47 cm. At the bottom is Historia Reiss at 145 cm (4'9\"), the shortest main character in the series — 15 cm below even Levi, and a full head below the average woman. Annie Leonhart, the Female Titan's holder, is 153 cm (5'0\"), and Connie, before his growth spurt, is 158 cm. At the top, Bertholdt Hoover stands 192 cm (6'4\"), the tallest of the 104th and the holder of the largest Titan of all, followed by Erwin at 188 cm and Reiner at 185 cm in 850. Between those poles sits the bulk of the Survey Corps: Jean at 175 cm, Ymir at 172 cm, and a 170 cm cluster of Eren, Mikasa and Hange Zoë.",
+          'That spread does real narrative work. The 104th are teenagers of visibly different builds thrown into the same uniform, and the guidebook numbers preserve the awkwardness: a 145 cm queen-to-be and a 192 cm Titan shifter graduate in the same class. It also quietly explains the anime\u2019s staging. When Bertholdt looms over Armin in a scene, or Historia disappears into a crowd, the camera is not exaggerating much — 47 cm is roughly the difference between a small adult and a professional basketball guard.',
+          'For readers arriving from our other anime comparisons, the cast sits in a familiar band. Demon Slayer\u2019s heroes cluster around 165 cm with its tallest Hashira at 220 cm; Attack on Titan\u2019s humans are more evenly spread and its extremes are less extreme — nobody here is 220 cm. The impossibility in this series is not saved for the humans. It is saved for what they fight.',
+        ],
+      },
+      {
+        id: 'the-titans',
+        heading: 'The Titans: From the 4 m Cart to the 60 m Colossal',
+        subheading: 'Nine Titan powers, measured in metres — and the one that peers over the Walls.',
+        paragraphs: [
+          'The Nine Titans are where the height chart stops being a classroom and becomes a skyline. From smallest to largest, the standard forms run: Cart Titan 4 m, Jaw Titan 5 m, Founding Titan 13 m, Female Titan 14 m, Attack Titan 15 m, Armored Titan 15 m, War Hammer Titan 15 m, Beast Titan 17 m, and Colossal Titan 60 m. Most of them cluster in the 13–17 m band — roughly a four- or five-storey building, eight to ten times the height of the human inside. Eren\u2019s 15 m Attack Titan, for instance, is about eight times his adult height of 183 cm, and exactly the same height as Reiner\u2019s Armored Titan, which is why their fights are framed as equals.',
+          'The Colossal Titan is in a class of its own, and the gap is the story\u2019s founding image. At 60 m it is four times the height of the Attack Titan and about 35 times the height of Armin, who eventually inherits it. The Walls that protect humanity — Maria, Rose and Sina — stand about 50 m tall, which was enough against every ordinary Titan and against eight of the nine powers. The Colossal clears them by roughly 10 m, head and shoulders above the parapet: the single shot that opens the series works because the arithmetic says it should. The chart below draws the comparison at 1:10 scale — every figure divided by ten, so the Colossal\u2019s 60 m becomes 600 cm and Eren becomes a 17 cm sliver at the base. That sliver is the honest picture of a human next to these things.',
+          'Two cautions belong with the Titan numbers. First, the Founding Titan\u2019s standard form is listed at 13 m; the enormous skeletal form Eren takes in the final arc has no official published height, and the 200-plus-metre figures on fan wikis are visual estimates, not guidebook data — treat them as such. Second, Titan heights attach to the power, not the person: Bertholdt at 192 cm and Armin at 169 cm both become the same 60 m Colossal. The human inside is, to the Titan, a rounding error.',
+        ],
+        image: {
+          src: '/assets/blog/attack-on-titan-character-heights/titans-scale.webp',
+          alt: 'Height comparison chart at 1:10 scale showing Eren at 17 cm, the Attack Titan at 150 cm, the Beast Titan at 170 cm, the Walls at 500 cm and the Colossal Titan at 600 cm',
+          caption: 'The Titans and the Walls at 1:10 scale (every height divided by ten): Eren 17 cm, Attack Titan 15 m, Beast Titan 17 m, the Walls about 50 m, Colossal Titan 60 m. The Colossal clears the Walls by roughly 10 m — and Eren is the sliver at the bottom left.',
+        },
+        callout: {
+          title: 'Why the Walls failed',
+          text: 'The Walls are about 50 m tall. Eight of the Nine Titans are 17 m or shorter. The Colossal Titan is 60 m — the only one that can look over the top, which is precisely what it does in the first episode.',
+          type: 'info',
+        },
+      },
+      {
+        id: 'see-where-you-stand',
+        heading: 'See Where You Stand in the Survey Corps',
+        subheading: 'The chart at the top is preloaded — add your height and find your rank.',
+        paragraphs: [
+          'The comparison tool at the top of this article is preloaded with the year-850 core: Eren and Mikasa at 170 cm, Levi at 160 cm and Erwin at 188 cm. Add your own height and the chart redraws instantly. If you are 170 cm, you stand eye to eye with both leads; at 160 cm you match Levi, which history suggests is no obstacle to being the most dangerous person in the room; at 183 cm you match the adult Eren of 854; and you would need 192 cm to look Bertholdt in the eye.',
+          'A few experiments worth trying. First, the timeskip test: line up Eren at 170 cm and Eren at 183 cm either side of Levi at 160 cm and watch a 10 cm gap become 23 cm. Second, the commander test: stand yourself between Levi and Erwin and see whose shoulder your eye line reaches. Third, the Titan test: add the Attack Titan at 1,500 cm and see how many of you, stacked head to toe, it would take to reach its head — for a 170 cm reader the answer is just under nine.',
+          'And if this cast has whetted your appetite for fictional height charts, the rest of the blog goes further in every direction: Demon Slayer\u2019s Hashira span 69 cm inside a single rank, One Piece and Jujutsu Kaisen have their own guidebook ladders, and the Eiffel Tower comparison shows what happens when the thing next to the human is 330 m of iron. Attack on Titan, though, keeps the crown for range: 145 cm to 60 m in a single story, with the strongest soldier near the bottom of it.',
+        ],
+        callout: {
+          title: 'Try it now',
+          text: 'Add your height to the chart above. 160 cm makes you Levi\u2019s height, 170 cm makes you Eren-and-Mikasa height, 183 cm makes you adult Eren, and 188 cm puts you eye to eye with Erwin Smith.',
+          type: 'tip',
+        },
+      },
+    ],
+    faq: [
+      {
+        question: 'How tall is Eren Yeager?',
+        answer:
+          "Eren Yeager is 170 cm (5'7\") in the year 850, when he is about 15, according to the official Attack on Titan Guidebook. After the four-year timeskip, the Character Encyclopedia FINAL lists him at 183 cm (6'0\") in 854, aged about 19. Both figures are official; which one is correct depends on where you are in the story.",
+      },
+      {
+        question: 'How tall is Levi Ackerman?',
+        answer:
+          "Levi Ackerman is 160 cm (5'3\") and 65 kg in the official guidebook, and the figure does not change after the timeskip. That makes humanity's strongest soldier 10 cm shorter than the 15-year-old Eren, 16 cm shorter than the adult Mikasa, and 28 cm shorter than his commander Erwin Smith at 188 cm. Listings that put Levi at 5'2\" come from measuring anime frames, not from official profiles.",
+      },
+      {
+        question: 'Is Mikasa taller than Eren?',
+        answer:
+          "No — in the year 850 they are exactly the same height, both 170 cm (5'7\") in the official guidebook. After the timeskip Eren grows to 183 cm and Mikasa to 176 cm (5'9\"), so by 854 Eren stands 7 cm taller than her. Mikasa is, however, 10 cm taller than her fellow Ackerman Levi in 850, and 16 cm taller by 854.",
+      },
+      {
+        question: 'Who is the tallest Attack on Titan character?',
+        answer:
+          "Among the main human cast in the year 850, Bertholdt Hoover is tallest at 192 cm (6'4\"), followed by Erwin Smith at 188 cm. After the timeskip Jean Kirstein reaches 190 cm, the tallest of the surviving cadets. Including Titans, the Colossal Titan is tallest at 60 m — about 35 times the height of Armin Arlert, who inherits it.",
+      },
+      {
+        question: 'How tall is the Colossal Titan?',
+        answer:
+          'The Colossal Titan is 60 m (about 197 ft) tall, as stated in the series and the official encyclopedias. That is four times the 15 m Attack Titan and roughly 10 m taller than the Walls, which stand about 50 m — which is why it can peer over Wall Maria in the opening episode. The next-tallest of the Nine Titans, the Beast Titan, is 17 m.',
+      },
+      {
+        question: 'How tall are the Walls in Attack on Titan?',
+        answer:
+          'The three Walls — Maria, Rose and Sina — are about 50 m (roughly 164 ft) tall above ground. That was more than enough against ordinary Titans and eight of the Nine Titan powers, which are 17 m or shorter. Only the 60 m Colossal Titan exceeds them, clearing the top by about 10 m.',
+      },
+    ],
+    sources: [
+      {
+        title: 'Ages, Heights, and Birthdays of Attack on Titan\u2019s Characters — GameRant',
+        url: 'https://gamerant.com/attack-titan-characters-age-height-birthday',
+        description: 'Year-850 baseline table updated 31 October 2026: Eren 170 cm, Mikasa 170 cm, Armin 163 cm, Levi 160 cm, Erwin 188 cm, Historia 145 cm.',
+      },
+      {
+        title: 'Attack on Titan Character Heights — HeightComparison3D',
+        url: 'https://heightcomparison3d.com/characters/attack-on-titan',
+        description: 'Guidebook-traced heights with the 850-to-854 growth table: Eren 170→183 cm, Mikasa 170→176 cm, Armin 163→169 cm, Jean 175→190 cm, Connie 158→180 cm, plus Titan heights.',
+      },
+      {
+        title: 'Attack on Titan Characters: Names, Heights & Voice Actors — Kurokoma',
+        url: 'https://kurokoma.com/pages/attack-on-titan-characters#nanaba',
+        description: 'Independent reproduction of the official profiles confirming Eren 170 cm, Mikasa 170 cm, Levi 160 cm, Erwin 188 cm and Historia 145 cm.',
+      },
+      {
+        title: 'Attack on Titan: All 9 Titans, Ranked by Height — CBR',
+        url: 'https://www.cbr.com/attack-on-titan-height-ranking/',
+        description: 'The Nine Titans from Cart 4 m and Jaw 5 m through Female 14 m, Attack/Armored/War Hammer 15 m and Beast 17 m to Colossal 60 m; Founding Titan standard form 13 m.',
+      },
+      {
+        title: 'Attack on Titan: Strongest Titans in the Series, Ranked — DualShockers',
+        url: 'https://www.dualshockers.com/attack-on-titan-strongest-titans/',
+        description: 'Independent table of the Nine Titans\u2019 heights and inheritors, agreeing with the figures used here.',
+      },
+      {
+        title: 'Why Were the Walls in Attack on Titan Not Taller? — CBR',
+        url: 'https://www.cbr.com/aot-walls-too-short/',
+        description: 'The Walls of Paradis at approximately 50 m, set against the 60 m Colossal Titan.',
+      },
+      {
+        title: 'Attack on Titan Character Heights — Make Me Charts',
+        url: 'https://makemecharts.com/height/anime-attack-on-titan-characters/',
+        description: 'Cross-check for the human cast range, the Eren–Mikasa 170 cm tie, Titan sizes and the 50 m Walls.',
+      },
+      {
+        title: 'CDC/NCHS Anthropometric Reference Data, August 2021–August 2023',
+        url: 'https://stacks.cdc.gov/view/cdc/174595',
+        description: 'Measured mean height for US men aged 20 and over: 68.9 inches, about 175 cm — the real-world baseline Eren\u2019s 170 cm is compared against.',
+      },
+    ],
+    relatedSlugs: ['demon-slayer-character-heights', 'one-piece-anime-character-heights', 'jujutsu-kaisen-character-heights', 'eiffel-tower-height-vs-human', 'what-does-6-feet-look-like', 'superhero-heights-compared'],
+  },
 ];
